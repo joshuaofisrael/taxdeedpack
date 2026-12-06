@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {"@type": "Organization","@id": "https://taxdeedpack.com/#org","name": "Tax Deed Pack","url": "https://taxdeedpack.com"},
-    {"@type": "WebPage","@id": "https://taxdeedpack.com/auctions/polk-fl-tax-deed-sale-november-19-2026.html#webpage","url": "https://taxdeedpack.com/auctions/polk-fl-tax-deed-sale-november-19-2026.html","name": "Polk County FL Tax Deed Sale November 19, 2026","description": "Sourced guide to the Polk County, Florida online tax deed sale scheduled for November 19, 2026.","isPartOf": { "@id": "https://taxdeedpack.com/#website" },"publisher": { "@id": "https://taxdeedpack.com/#org" },"author": { "@id": "https://taxdeedpack.com/#org" },"datePublished": "2026-10-23","dateModified": "2026-10-27"},
+    {"@type": "WebPage","@id": "https://taxdeedpack.com/auctions/polk-fl-tax-deed-sale-november-19-2026.html#webpage","url": "https://taxdeedpack.com/auctions/polk-fl-tax-deed-sale-november-19-2026.html","name": "Polk County FL Tax Deed Sale November 19, 2026","description": "Sourced guide to the Polk County, Florida online tax deed sale scheduled for November 19, 2026.","isPartOf": { "@id": "https://taxdeedpack.com/#website" },"publisher": { "@id": "https://taxdeedpack.com/#org" },"author": { "@id": "https://taxdeedpack.com/#org" },"datePublished": "2026-10-23","dateModified": "2026-12-06"},
     {"@type": "BreadcrumbList","itemListElement": [
       {"@type": "ListItem","position": 1,"name": "Home","item": "https://taxdeedpack.com/"},
       {"@type": "ListItem","position": 2,"name": "Polk County, Florida tax deed sale: November 19, 2026","item": "https://taxdeedpack.com/auctions/polk-fl-tax-deed-sale-november-19-2026.html"}
@@ -47,7 +47,7 @@
   gtag('config', 'G-702DE55215');
 </script>
 </head>
-<body>
+<body data-sale-end="2026-11-19">
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="../index.html">
@@ -70,12 +70,14 @@
     <section class="about-hero">
       <div class="wrap">
         <nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">Home</a> &middot; <span>Polk County, Florida tax deed sale: November 19, 2026</span></nav>
-        <p class="kicker">Upcoming county auction</p>
+        <p class="kicker" data-kicker>Past county auction</p>
         <h1>Polk County, Florida tax deed sale: November 19, 2026</h1>
         <p class="fine byline">By the Tax Deed Pack research team</p>
         <p class="lede">Online auction Thursday, November 19, 2026 at 9:30 a.m. at polk.realtaxdeed.com. Fund your bidder account before the sale, and have full payment to the Clerk by 11 a.m. the next business day.<sup>1</sup><sup>2</sup><sup>3</sup></p>
         <p><a class="btn btn-gold" href="../order.html?county=Polk&amp;state=FL">Order a Research Pack for a sale parcel</a></p>
-        <p class="fine"><strong>Order by Monday, November 16, 2026 for delivery before the Thursday, November 19 sale.</strong> Packs are emailed within about 4 business hours after payment and a complete address or parcel ID are received.</p>
+        <!-- sale-status -->
+        <p class="fine" data-passed-note><strong>This sale was scheduled for November 19, 2026, and that date has passed.</strong> This page is a historical record. It does not report results. Check the Clerk site for results and any later sale date. Standing clerk rules are on the <a href="../counties/polk-county-fl.html">Polk County page</a>. Sales still ahead are on the <a href="../index.html#upcoming-auction">upcoming sales list</a>.</p>
+        <!-- /sale-status -->
       </div>
     </section>
 
@@ -184,7 +186,7 @@
             <li id="fn2">Notice of Application for a Tax Deed (Polk County), holder Gerry S Young, Certificate No. 4220, year of issuance 2024, Tax Deed Number 00210-2026, parcel 25-25-06-0000-0003-4030, Polk City FL 33868, subject to 2026 taxes; to be sold online at www.polk.realtaxdeed.com on November 19, 2026 at 9:30 a.m. unless redeemed; dated September 16, 2026, Stacy M. Butterfield, Clerk of Circuit Court; published October 7, 14, 21 and 28, 2026. Full text as reproduced by NoticeRegistry (not the publisher), retrieved 23 Oct 2026. <a href="https://www.noticeregistry.com/florida/notice/tax-sale-polk-city-11704207" rel="noopener noreferrer">https://www.noticeregistry.com/florida/notice/tax-sale-polk-city-11704207</a></li>
             <li id="fn3">Polk County Clerk of the Circuit Court and Comptroller, Tax Deeds page: sales advertised and held on the third Thursday of each month at 9:30 a.m. (third Wednesday if a holiday), all sales online; register and fund before the sale; $100 bid increments; non refundable deposit of 5% of final bid or $200, whichever is greater; payment and fees by 11 a.m. the following business day or within 24 hours by cashier&rsquo;s check, cash or wire; default bans of 90 days, one year and permanent; sold on the tax roll legal description, subject to unpaid governmental judgments or liens, without warranties as to title or improvements; owner may redeem until full payment; opening bid subject to change. Retrieved 23 Oct 2026. <a href="https://www.polkclerkfl.gov/189/Tax-Deeds" rel="noopener noreferrer">https://www.polkclerkfl.gov/189/Tax-Deeds</a></li>
           </ol>
-          <p class="muted">INFORMATION AND RESEARCH PRODUCT ONLY. This page summarizes public sources for investors researching an upcoming sale. It is not legal, tax, or investment advice. Tax Deed Pack does not conduct the auction and does not guarantee title.</p>
+          <p class="muted">INFORMATION AND RESEARCH PRODUCT ONLY. This page summarizes public sources for a published sale date. When that date has passed, the page is a historical record and it does not report results. It is not legal, tax, or investment advice. Tax Deed Pack does not conduct the auction and does not guarantee title.</p>
         </div>
       </div>
     </section>
@@ -212,5 +214,6 @@
   <script src="../assets/js/site.js"></script>
 <script data-goatcounter="https://taxdeedpack.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "db9e79b7b3714930a77698b5920f2702"}'></script>
+<script src="../assets/js/auction-status.js"></script>
 </body>
 </html>

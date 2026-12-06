@@ -32,7 +32,7 @@
       "isPartOf": { "@id": "https://taxdeedpack.com/#website" },
       "publisher": { "@id": "https://taxdeedpack.com/#org" },"author": { "@id": "https://taxdeedpack.com/#org" },
       "datePublished": "2026-11-01",
-      "dateModified": "2026-11-01"
+      "dateModified": "2026-12-06"
     },
     {"@type": "BreadcrumbList","itemListElement": [
       {"@type": "ListItem","position": 1,"name": "Home","item": "https://taxdeedpack.com/"},
@@ -68,7 +68,7 @@
   gtag('config', 'G-702DE55215');
 </script>
 </head>
-<body>
+<body data-sale-end="2026-12-03">
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="../index.html">
@@ -91,12 +91,14 @@
     <section class="about-hero">
       <div class="wrap">
         <nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">Home</a> &middot; <span>Pasco County, Florida tax deed sale: December 3, 2026</span></nav>
-        <p class="kicker">Upcoming county auction</p>
+        <p class="kicker" data-kicker>Past county auction</p>
         <h1>Pasco County, Florida tax deed sale: December 3, 2026</h1>
         <p class="fine byline">By the Tax Deed Pack research team</p>
         <p class="lede">Online auction Thursday, December 3, 2026 at 10:00 a.m. at pasco.realtaxdeed.com. ACH deposits take five full business days to settle, and wired balances are due by 4:00 p.m. on sale day.<sup>1</sup><sup>4</sup></p>
         <p><a class="btn btn-gold" href="../order.html?county=Pasco&amp;state=FL">Order a Research Pack for a sale parcel</a></p>
-        <p class="fine"><strong>Order by Friday, November 20, 2026 to have the pack before you fund an ACH deposit for the Thursday, December 3 sale.</strong> Packs are emailed within about 4 business hours after payment and a complete address or parcel ID are received.</p>
+        <!-- sale-status -->
+        <p class="fine" data-passed-note><strong>This sale was scheduled for December 3, 2026, and that date has passed.</strong> This page is a historical record. It does not report results. Check the Clerk site for results and any later sale date. Standing clerk rules are on the <a href="../counties/pasco-county-fl.html">Pasco County page</a>. Sales still ahead are on the <a href="../index.html#upcoming-auction">upcoming sales list</a>.</p>
+        <!-- /sale-status -->
       </div>
     </section>
 
@@ -195,7 +197,7 @@
             <li id="fn5">Pasco County Clerk and Comptroller, Tax Deed Sales: register at pasco.realtaxdeed.com and place a deposit before the sale; sales held online on Thursdays, monthly as necessary, beginning at 10:00 a.m.; sale list online; Clerk and RealAuction not responsible for accuracy of site information. Retrieved 1 Nov 2026. <a href="https://www.pascoclerk.com/201/Tax-Deed-Sales" rel="noopener noreferrer">https://www.pascoclerk.com/201/Tax-Deed-Sales</a></li>
             <li id="fn6">Pasco County Clerk and Comptroller, Public Tax Deed Information: create RealAuction login before delivering deposit funds; cashier&rsquo;s checks no more than six months old; ACH, split payments, personal and business checks not accepted for final payment. Retrieved 1 Nov 2026. <a href="https://app.pascoclerk.com/public-sup-svcs-tax-deed-info.asp" rel="noopener noreferrer">https://app.pascoclerk.com/public-sup-svcs-tax-deed-info.asp</a></li>
           </ol>
-          <p class="muted">INFORMATION AND RESEARCH PRODUCT ONLY. This page summarizes public sources for investors researching an upcoming sale. It is not legal, tax, or investment advice. Tax Deed Pack does not conduct the auction and does not guarantee title.</p>
+          <p class="muted">INFORMATION AND RESEARCH PRODUCT ONLY. This page summarizes public sources for a published sale date. When that date has passed, the page is a historical record and it does not report results. It is not legal, tax, or investment advice. Tax Deed Pack does not conduct the auction and does not guarantee title.</p>
         </div>
       </div>
     </section>
@@ -223,5 +225,6 @@
   <script src="../assets/js/site.js"></script>
 <script data-goatcounter="https://taxdeedpack.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "db9e79b7b3714930a77698b5920f2702"}'></script>
+<script src="../assets/js/auction-status.js"></script>
 </body>
 </html>

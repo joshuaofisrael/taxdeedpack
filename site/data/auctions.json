@@ -1,0 +1,150 @@
+{
+  "timezone": "America/New_York",
+  "rule": "A sale is past when the America/New_York calendar date is after saleEnd. The morning after the sale, it leaves upcoming modules. Do not add a later sale date until a clerk or comptroller notice is cited. Do not add sale results.",
+  "auctions": [
+    {
+      "county": "Hillsborough",
+      "countySlug": "hillsborough-county-fl",
+      "file": "auctions/hillsborough-fl-tax-deed-sale-october-15-2026.html",
+      "saleEnd": "2026-10-15",
+      "dateLabel": "October 15, 2026",
+      "passedLead": "This sale was scheduled for October 15, 2026, and that date has passed.",
+      "cardTitle": "Hillsborough County, October 15, 2026",
+      "orderLabel": "Order a Hillsborough County pack"
+    },
+    {
+      "county": "Collier",
+      "countySlug": "collier-county-fl",
+      "file": "auctions/collier-fl-tax-deed-sale-october-19-2026.html",
+      "saleEnd": "2026-10-19",
+      "dateLabel": "October 19, 2026",
+      "passedLead": "This sale was scheduled for October 19, 2026, and that date has passed.",
+      "cardTitle": "Collier County, October 19, 2026",
+      "orderLabel": "Order a Collier County pack"
+    },
+    {
+      "county": "Lee",
+      "countySlug": "lee-county-fl",
+      "file": "auctions/lee-fl-tax-deed-sale-october-20-2026.html",
+      "saleEnd": "2026-10-20",
+      "dateLabel": "October 20, 2026",
+      "passedLead": "This sale was scheduled for October 20, 2026, and that date has passed.",
+      "cardTitle": "Lee County, October 20, 2026",
+      "orderLabel": "Order a Lee County pack"
+    },
+    {
+      "county": "Gulf",
+      "countySlug": "gulf-county-fl",
+      "file": "auctions/gulf-fl-tax-deed-sale-october-28-2026.html",
+      "saleEnd": "2026-10-28",
+      "dateLabel": "October 28, 2026",
+      "passedLead": "This sale was scheduled for October 28, 2026, and that date has passed.",
+      "cardTitle": "Gulf County, October 28, 2026",
+      "orderLabel": "Order a Gulf County pack"
+    },
+    {
+      "county": "Sarasota",
+      "countySlug": "sarasota-county-fl",
+      "file": "auctions/sarasota-fl-tax-deed-sales-november-4-5-2026.html",
+      "saleEnd": "2026-11-05",
+      "dateLabel": "November 4 and 5, 2026",
+      "passedLead": "This sale was scheduled for November 4 and 5, 2026, and those dates have passed.",
+      "cardTitle": "Sarasota County, November 4 and 5, 2026",
+      "orderLabel": "Order a Sarasota County pack"
+    },
+    {
+      "county": "Orange",
+      "countySlug": "orange-county-fl",
+      "file": "auctions/orange-fl-tax-deed-sale-november-5-2026.html",
+      "saleEnd": "2026-11-05",
+      "dateLabel": "November 5, 2026",
+      "passedLead": "This sale was scheduled for November 5, 2026, and that date has passed.",
+      "cardTitle": "Orange County, November 5, 2026",
+      "orderLabel": "Order an Orange County pack"
+    },
+    {
+      "county": "Osceola",
+      "countySlug": "osceola-county-fl",
+      "file": "auctions/osceola-fl-tax-deed-sale-november-10-2026.html",
+      "saleEnd": "2026-11-10",
+      "dateLabel": "November 10, 2026",
+      "passedLead": "This sale was scheduled for November 10, 2026, and that date has passed.",
+      "cardTitle": "Osceola County, November 10, 2026",
+      "orderLabel": "Order an Osceola County pack"
+    },
+    {
+      "county": "Seminole",
+      "countySlug": "seminole-county-fl",
+      "file": "auctions/seminole-fl-tax-deed-sale-november-12-2026.html",
+      "saleEnd": "2026-11-12",
+      "dateLabel": "November 12, 2026",
+      "passedLead": "This sale was scheduled for November 12, 2026, and that date has passed.",
+      "cardTitle": "Seminole County, November 12, 2026",
+      "orderLabel": "Order a Seminole County pack"
+    },
+    {
+      "county": "Volusia",
+      "countySlug": "volusia-county-fl",
+      "file": "auctions/volusia-fl-tax-deed-sale-november-17-2026.html",
+      "saleEnd": "2026-11-17",
+      "dateLabel": "November 17, 2026",
+      "passedLead": "This sale was scheduled for November 17, 2026, and that date has passed.",
+      "cardTitle": "Volusia County, November 17, 2026",
+      "orderLabel": "Order a Volusia County pack"
+    },
+    {
+      "county": "Pinellas",
+      "countySlug": "pinellas-county-fl",
+      "file": "auctions/pinellas-fl-tax-deed-sale-november-18-2026.html",
+      "saleEnd": "2026-11-18",
+      "dateLabel": "November 18, 2026",
+      "passedLead": "This sale was scheduled for November 18, 2026, and that date has passed.",
+      "cardTitle": "Pinellas County, November 18, 2026",
+      "orderLabel": "Order a Pinellas County pack"
+    },
+    {
+      "county": "Polk",
+      "countySlug": "polk-county-fl",
+      "file": "auctions/polk-fl-tax-deed-sale-november-19-2026.html",
+      "saleEnd": "2026-11-19",
+      "dateLabel": "November 19, 2026",
+      "passedLead": "This sale was scheduled for November 19, 2026, and that date has passed.",
+      "cardTitle": "Polk County, November 19, 2026",
+      "orderLabel": "Order a Polk County pack"
+    },
+    {
+      "county": "Pasco",
+      "countySlug": "pasco-county-fl",
+      "file": "auctions/pasco-fl-tax-deed-sale-december-3-2026.html",
+      "saleEnd": "2026-12-03",
+      "dateLabel": "December 3, 2026",
+      "passedLead": "This sale was scheduled for December 3, 2026, and that date has passed.",
+      "cardTitle": "Pasco County, December 3, 2026",
+      "orderLabel": "Order a Pasco County pack"
+    },
+    {
+      "county": "Marion",
+      "countySlug": "marion-county-fl",
+      "file": "auctions/marion-fl-tax-deed-sale-december-9-2026.html",
+      "saleEnd": "2026-12-09",
+      "dateLabel": "December 9, 2026",
+      "passedLead": "This sale was scheduled for December 9, 2026, and that date has passed.",
+      "cardTitle": "Marion County, December 9, 2026",
+      "orderLabel": "Order a Marion County pack",
+      "upcomingNote": "The Clerk deposit cutoff cited for this sale is Monday, December 7, 2026.",
+      "cardBody": "Online Wednesday, December 9, 2026 at 9:00 a.m. E.S.T. at marion.realtaxdeed.com. Deposit $200 or 5% of the anticipated bid by Monday, December 7. Balance due within 24 hours. The Clerk gives no street addresses."
+    },
+    {
+      "county": "Brevard",
+      "countySlug": "brevard-county-fl",
+      "file": "auctions/brevard-fl-tax-deed-sale-december-10-2026.html",
+      "saleEnd": "2026-12-10",
+      "dateLabel": "December 10, 2026",
+      "passedLead": "This sale was scheduled for December 10, 2026, and that date has passed.",
+      "cardTitle": "Brevard County, December 10, 2026",
+      "orderLabel": "Order a Brevard County pack",
+      "upcomingNote": "Order by Tuesday, December 8, 2026 for delivery before the Thursday, December 10 sale.",
+      "cardBody": "Online Thursday, December 10, 2026 at brevard.realforeclose.com. Deposit $200 or 5% of the bid in the auction account. Balance due by noon the next business day. Sources cited on the sale guide, retrieved October 31, 2026, describe this as the last Brevard date those sources listed for 2026."
+    }
+  ]
+}

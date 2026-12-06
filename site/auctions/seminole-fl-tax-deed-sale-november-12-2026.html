@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@graph": [
     {"@type": "Organization","@id": "https://taxdeedpack.com/#org","name": "Tax Deed Pack","url": "https://taxdeedpack.com"},
-    {"@type": "WebPage","@id": "https://taxdeedpack.com/auctions/seminole-fl-tax-deed-sale-november-12-2026.html#webpage","url": "https://taxdeedpack.com/auctions/seminole-fl-tax-deed-sale-november-12-2026.html","name": "Seminole County FL Tax Deed Sale November 12, 2026","description": "Sourced guide to the Seminole County, Florida online tax deed sale scheduled for November 12, 2026.","isPartOf": { "@id": "https://taxdeedpack.com/#website" },"publisher": { "@id": "https://taxdeedpack.com/#org" },"author": { "@id": "https://taxdeedpack.com/#org" },"datePublished": "2026-10-28","dateModified": "2026-10-28"},
+    {"@type": "WebPage","@id": "https://taxdeedpack.com/auctions/seminole-fl-tax-deed-sale-november-12-2026.html#webpage","url": "https://taxdeedpack.com/auctions/seminole-fl-tax-deed-sale-november-12-2026.html","name": "Seminole County FL Tax Deed Sale November 12, 2026","description": "Sourced guide to the Seminole County, Florida online tax deed sale scheduled for November 12, 2026.","isPartOf": { "@id": "https://taxdeedpack.com/#website" },"publisher": { "@id": "https://taxdeedpack.com/#org" },"author": { "@id": "https://taxdeedpack.com/#org" },"datePublished": "2026-10-28","dateModified": "2026-12-06"},
     {"@type": "BreadcrumbList","itemListElement": [
       {"@type": "ListItem","position": 1,"name": "Home","item": "https://taxdeedpack.com/"},
       {"@type": "ListItem","position": 2,"name": "Seminole County, Florida tax deed sale: November 12, 2026","item": "https://taxdeedpack.com/auctions/seminole-fl-tax-deed-sale-november-12-2026.html"}
@@ -46,7 +46,7 @@
   gtag('config', 'G-702DE55215');
 </script>
 </head>
-<body>
+<body data-sale-end="2026-11-12">
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="../index.html">
@@ -69,12 +69,14 @@
     <section class="about-hero">
       <div class="wrap">
         <nav class="breadcrumb" aria-label="breadcrumb"><a href="../index.html">Home</a> &middot; <span>Seminole County, Florida tax deed sale: November 12, 2026</span></nav>
-        <p class="kicker">Upcoming county auction</p>
+        <p class="kicker" data-kicker>Past county auction</p>
         <h1>Seminole County, Florida tax deed sale: November 12, 2026</h1>
         <p class="fine byline">By the Tax Deed Pack research team</p>
         <p class="lede">Online auction Thursday, November 12, 2026 at 9:00 a.m. at seminole.realtaxdeed.com, run by the Seminole County Clerk of the Circuit Court and Comptroller. The sale fee, documentary stamps and recording fees are paid at the sale, and the full high bid is due within 24 hours.<sup>1</sup><sup>4</sup></p>
         <p><a class="btn btn-gold" href="../order.html?county=Seminole&amp;state=FL">Order a Research Pack for a sale parcel</a></p>
-        <p class="fine"><strong>Order by Monday, November 9, 2026 for delivery before the Thursday, November 12 sale.</strong> Packs are emailed within about 4 business hours after payment and a complete address or parcel ID are received.</p>
+        <!-- sale-status -->
+        <p class="fine" data-passed-note><strong>This sale was scheduled for November 12, 2026, and that date has passed.</strong> This page is a historical record. It does not report results. Check the Clerk site for results and any later sale date. Standing clerk rules are on the <a href="../counties/seminole-county-fl.html">Seminole County page</a>. Sales still ahead are on the <a href="../index.html#upcoming-auction">upcoming sales list</a>.</p>
+        <!-- /sale-status -->
       </div>
     </section>
 
@@ -172,7 +174,7 @@
             <li id="fn3">Seminole County Clerk of the Circuit Court and Comptroller, Notice of Application for Tax Deed Auction, Certificate Number 2024002784, Parcel ID 17-21-30-512-0G00-0130 (Lot 13 Blk G Carriage Hill Unit 2 PB 15 PG 16 +17), same sale date, time and payment terms; dated 08/28/2026; publish September 23, 30, October 7, 14, 2026 (LN3754). Retrieved 28 Oct 2026. <a href="https://www.noticeregistry.com/florida/notice/tax-sale-sanford-11690458" rel="noopener noreferrer">https://www.noticeregistry.com/florida/notice/tax-sale-sanford-11690458</a></li>
             <li id="fn4">Seminole County Clerk of the Circuit Court and Comptroller, Tax Deed Sales: the Clerk is statutorily responsible for conducting tax deed sales under Chapter 197, Florida Statutes; certificate holders apply through the Tax Collector and no court case is filed; all properties sold are buyer beware and a tax deed does not guarantee clear and marketable title; auction calendar at seminole.realtaxdeed.com and case files at seminole.realtdm.com; mailing address P.O. Box 8099, Sanford, FL 32772-8099. Retrieved 28 Oct 2026. <a href="https://www.seminoleclerk.org/tax-deed-sales/" rel="noopener noreferrer">https://www.seminoleclerk.org/tax-deed-sales/</a></li>
           </ol>
-          <p class="muted">INFORMATION AND RESEARCH PRODUCT ONLY. This page summarizes public sources for investors researching an upcoming sale. It is not legal, tax, or investment advice. Tax Deed Pack does not conduct the auction and does not guarantee title.</p>
+          <p class="muted">INFORMATION AND RESEARCH PRODUCT ONLY. This page summarizes public sources for a published sale date. When that date has passed, the page is a historical record and it does not report results. It is not legal, tax, or investment advice. Tax Deed Pack does not conduct the auction and does not guarantee title.</p>
         </div>
       </div>
     </section>
@@ -200,5 +202,6 @@
   <script src="../assets/js/site.js"></script>
 <script data-goatcounter="https://taxdeedpack.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "db9e79b7b3714930a77698b5920f2702"}'></script>
+<script src="../assets/js/auction-status.js"></script>
 </body>
 </html>
