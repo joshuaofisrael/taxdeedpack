@@ -37,7 +37,7 @@
       "isPartOf": { "@id": "https://taxdeedpack.com/#website" },
       "publisher": { "@id": "https://taxdeedpack.com/#org" },"author": { "@id": "https://taxdeedpack.com/#org" },
       "datePublished": "2026-10-13",
-      "dateModified": "2026-10-27"
+      "dateModified": "2026-12-06"
     },
     {"@type": "BreadcrumbList","itemListElement": [
       {"@type": "ListItem","position": 1,"name": "Home","item": "https://taxdeedpack.com/"},
@@ -101,7 +101,7 @@
   gtag('config', 'G-702DE55215');
 </script>
 </head>
-<body>
+<body data-sale-end="2026-10-15">
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="../index.html">
@@ -125,12 +125,14 @@
 
     <section class="about-hero">
       <div class="wrap">
-        <p class="kicker">Past county auction</p>
+        <p class="kicker" data-kicker>Past county auction</p>
         <h1>Hillsborough County, Florida tax deed sale: October 15, 2026</h1>
         <p class="fine byline">By the Tax Deed Pack research team</p>
         <p class="lede">Online auction Thursday, October 15, 2026. Notices of Application for Tax Deed state listed parcels sell to the highest bidder at <a href="https://www.hillsborough.realtaxdeed.com" rel="noopener noreferrer">www.hillsborough.realtaxdeed.com</a> unless redeemed first.<sup>1</sup></p>
         <p><a class="btn btn-gold" href="../order.html?county=Hillsborough&amp;state=FL">Order a Research Pack for a sale parcel</a></p>
-        <p class="fine"><strong>This sale was scheduled for October 15, 2026, and that date has passed.</strong> Check the Clerk site for results and any future sale dates. For upcoming Florida sales you can still research, see <a href="sarasota-fl-tax-deed-sales-november-4-5-2026.html">Sarasota (November 4 and 5)</a>, <a href="orange-fl-tax-deed-sale-november-5-2026.html">Orange (November 5)</a>, <a href="osceola-fl-tax-deed-sale-november-10-2026.html">Osceola (November 10)</a> and <a href="seminole-fl-tax-deed-sale-november-12-2026.html">Seminole (November 12)</a>, or <a href="../index.html#upcoming-auction">all upcoming sales</a>.</p>
+        <!-- sale-status -->
+        <p class="fine" data-passed-note><strong>This sale was scheduled for October 15, 2026, and that date has passed.</strong> This page is a historical record. It does not report results. Check the Clerk site for results and any later sale date. Standing clerk rules are on the <a href="../counties/hillsborough-county-fl.html">Hillsborough County page</a>. Sales still ahead are on the <a href="../index.html#upcoming-auction">upcoming sales list</a>.</p>
+        <!-- /sale-status -->
       </div>
     </section>
 
@@ -218,7 +220,7 @@
             <li id="fn1">Florida Public Notices, Notice of Application for Tax Deed (publication date 2026-09-25), stating sale on (10/15/2026) online at www.hillsborough.realtaxdeed.com unless redeemed; Clerk named Victor D. Crist. <a href="https://floridapublicnotices.com/notices/11669671" rel="noopener noreferrer">https://floridapublicnotices.com/notices/11669671</a></li>
             <li id="fn2">Hillsborough County Clerk of the Circuit Court, Tax Deed Sales FAQ: sales on Thursdays at 10:00 a.m. online at RealAuction; deposit 5% or $200; full payment by 10 a.m. next business day; research before bidding; Florida Statute 197. <a href="https://www.hillsclerk.com/taxdeeds" rel="noopener noreferrer">https://www.hillsclerk.com/taxdeeds</a></li>
           </ol>
-          <p class="muted">INFORMATION AND RESEARCH PRODUCT ONLY. This page summarizes public sources for investors researching an upcoming sale. It is not legal, tax, or investment advice. Tax Deed Pack does not conduct the auction and does not guarantee title.</p>
+          <p class="muted">INFORMATION AND RESEARCH PRODUCT ONLY. This page summarizes public sources for a published sale date. When that date has passed, the page is a historical record and it does not report results. It is not legal, tax, or investment advice. Tax Deed Pack does not conduct the auction and does not guarantee title.</p>
         </div>
       </div>
     </section>
@@ -246,5 +248,6 @@
   <script src="../assets/js/site.js"></script>
 <script data-goatcounter="https://taxdeedpack.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "db9e79b7b3714930a77698b5920f2702"}'></script>
+<script src="../assets/js/auction-status.js"></script>
 </body>
 </html>
