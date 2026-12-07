@@ -1,0 +1,8 @@
+# Cloudflare Pages serves 404.html at /404 with status 200.
+# The meta robots tag is in the document. This header covers the same URL.
+/404
+  X-Robots-Tag: noindex, follow
+/404/
+  X-Robots-Tag: noindex, follow
+/404.html
+  X-Robots-Tag: noindex, follow

@@ -11,6 +11,19 @@ describe("site disclaimer copy", () => {
     expect(source).toContain("not acting as licensed real estate appraisers or real estate brokers");
   });
 
+  it("keeps the custom not found page out of the index", () => {
+    const missing = readFileSync("site/404.html", "utf8");
+    const sitemap = readFileSync("site/sitemap.xml", "utf8");
+    const headers = readFileSync("site/_headers", "utf8");
+    expect(missing).toContain('<meta name="robots" content="noindex, follow">');
+    expect(missing).not.toContain('rel="canonical"');
+    expect(missing).toContain("G-702DE55215");
+    expect(missing).toContain("db9e79b7b3714930a77698b5920f2702");
+    expect(missing).toContain("taxdeedpack.goatcounter.com");
+    expect(sitemap).not.toContain("taxdeedpack.com/404");
+    expect(headers).toContain("X-Robots-Tag: noindex, follow");
+  });
+
   it("lists preferred partner URLs on the home page", () => {
     const home = readFileSync("site/index.html", "utf8");
     expect(home).toContain("https://www.titleandabstract.com");
