@@ -9,7 +9,18 @@
 
 ## Guides
 
+- [Guides library](https://taxdeedpack.com/guides/): Index of tax deed and tax lien research guides.
+- [How Florida tax deed auctions work](https://taxdeedpack.com/guides/how-florida-tax-deed-auctions-work.html): Clerk sale sequence under Chapter 197, including notice, opening bid, deposit, and payment.
+- [How Florida tax certificate sales work](https://taxdeedpack.com/guides/florida-tax-certificate-sales.html): Collector certificate sales, lowest interest bidding, redemption, and the seven year expiration.
+- [How to read a Florida tax deed notice](https://taxdeedpack.com/guides/how-to-read-a-florida-tax-deed-notice.html): Sale date, legal description, certificate number, and what a notice usually omits.
+- [Tax sale systems by state](https://taxdeedpack.com/guides/tax-sale-systems-by-state.html): Florida, Arizona, Texas, California, Georgia, and Illinois, with official sources.
 - [Florida tax deed due diligence checklist](https://taxdeedpack.com/guides/florida-tax-deed-due-diligence-checklist.html): 12 step checklist for researching a Florida tax deed property before the auction, with Florida Statutes ch. 197 citations on liens, redemption, deposits and payment.
+- [Tax deed vs tax lien](https://taxdeedpack.com/guides/tax-deed-vs-tax-lien.html): Florida certificate versus tax deed auction.
+- [Florida tax deed surplus funds](https://taxdeedpack.com/guides/florida-tax-deed-surplus-funds.html): Clerk disbursement of leftover sale proceeds under section 197.582.
+
+## County sales
+
+- [County sale hub](https://taxdeedpack.com/auctions/): Index of Florida county tax deed sale pages on this site.
 
 ## Upcoming auctions
 
@@ -30,7 +41,8 @@
 
 ## Company
 
-- [About Us](https://taxdeedpack.com/about.html): who we are and how the software and AI assisted public record research works.
+- [About Us](https://taxdeedpack.com/about.html): who the site is for, how guides and Research Packs are sourced, and the update policy.
+- [Editorial policy](https://taxdeedpack.com/editorial.html): sourcing, corrections, and the line between free guides and the paid pack.
 - [Contact Us](https://taxdeedpack.com/contact/): Contact form for questions about the Research Pack, an existing order, or county coverage. Messages are delivered by email.
 
 ## Legal
