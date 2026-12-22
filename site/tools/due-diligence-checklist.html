@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="N-JAEAsyhSiDq1E6UAgzFEYdQvPS5l9eUC_9k7pfuW0">
+  <title>Tax Deed Due Diligence Checklist Tool | Tax Deed Pack</title>
+  <meta name="description" content="Free interactive tax deed due diligence checklist. Track parcel identity, liens, GIS, occupancy, and payment clocks, then print or download a summary.">
+  <link rel="canonical" href="https://taxdeedpack.com/tools/due-diligence-checklist">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Tax Deed Due Diligence Checklist Tool | Tax Deed Pack">
+  <meta property="og:description" content="Free interactive tax deed due diligence checklist. Track parcel identity, liens, GIS, occupancy, and payment clocks, then print or download a summary.">
+  <meta property="og:url" content="https://taxdeedpack.com/tools/due-diligence-checklist">
+  <meta property="og:site_name" content="Tax Deed Pack">
+  <meta property="og:image" content="https://taxdeedpack.com/assets/img/property-records-on-desk.webp">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap"></noscript>
+  <link rel="stylesheet" href="../assets/css/site.css?v=guidehub2">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-702DE55215"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-702DE55215');
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../">
+        <div>
+          <strong>Tax Deed Pack</strong>
+          <span>US tax sale reference</span>
+        </div>
+      </a>
+      <button class="menu-toggle" type="button" data-menu-toggle>Menu</button>
+      <nav class="nav" data-nav>
+        <a href="../guides/">Guides</a>
+        <a href="../states/">States</a>
+        <a href="../due-diligence/">Due diligence</a>
+        <a href="../tools/">Free tools</a>
+        <a href="../about">About</a>
+        <a href="../contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="about-hero"><div class="wrap">
+      <p class="kicker">Free browser tool</p>
+      <h1>Tax deed due diligence checklist</h1>
+      <p class="lede" style="color:inherit">Work a parcel before sale day. Checks and notes stay in this browser. Print the sheet or download a text summary. This is a research aid, not a title search or bid recommendation.</p>
+    </div></section>
+    <section><div class="wrap">
+      <form id="checklist-form" class="tool-layout">
+        <div class="tool-panel">
+          <h2>Parcel</h2>
+          <label for="parcelLabel">Parcel ID, address, or legal description</label>
+          <input id="parcelLabel" type="text" maxlength="180">
+          <label for="countyLabel">County</label>
+          <input id="countyLabel" type="text" maxlength="80">
+          <label for="stateLabel">State</label>
+          <input id="stateLabel" type="text" maxlength="40">
+          <label for="saleDateLabel">Sale date</label>
+          <input id="saleDateLabel" type="date">
+          <div class="progress-bar" aria-hidden="true"><span id="checklist-progress"></span></div>
+          <p id="checklist-progress-label" class="muted"></p>
+          <div class="check-row" data-check-id="id">
+            <input type="checkbox" aria-label="Mark item 1 done">
+            <div>
+              <strong>Confirm parcel identity</strong>
+              <p class="muted" style="margin:4px 0 0">Match the sale list legal description and parcel ID to the assessor card. Street addresses on auction lists are often incomplete.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="gis">
+            <input type="checkbox" aria-label="Mark item 2 done">
+            <div>
+              <strong>Map the parcel on county GIS</strong>
+              <p class="muted" style="margin:4px 0 0">Check shape, acreage, road frontage, canals, retention ponds, and whether the polygon is a sliver or common area.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="access">
+            <input type="checkbox" aria-label="Mark item 3 done">
+            <div>
+              <strong>Check legal access</strong>
+              <p class="muted" style="margin:4px 0 0">Look for recorded easements if the lot has no public road frontage.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="taxbill">
+            <input type="checkbox" aria-label="Mark item 4 done">
+            <div>
+              <strong>Read the tax bill and sale type</strong>
+              <p class="muted" style="margin:4px 0 0">Confirm whether this is a lien sale, a deed sale, a redeemable deed, or a treasurer foreclosure.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="redemption">
+            <input type="checkbox" aria-label="Mark item 5 done">
+            <div>
+              <strong>Confirm the redemption clock</strong>
+              <p class="muted" style="margin:4px 0 0">Some states close redemption before the sale. Others keep a post-sale clock. Write the statute and the deadline.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="govlien">
+            <input type="checkbox" aria-label="Mark item 6 done">
+            <div>
+              <strong>Search municipal and code liens</strong>
+              <p class="muted" style="margin:4px 0 0">City demolition, lot clearing, utility, and special assessment liens can remain after some tax deeds.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="irs">
+            <input type="checkbox" aria-label="Mark item 7 done">
+            <div>
+              <strong>Search federal tax liens</strong>
+              <p class="muted" style="margin:4px 0 0">Look for IRS notices against the owner of record and whether the United States was given sale notice.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="hoa">
+            <input type="checkbox" aria-label="Mark item 8 done">
+            <div>
+              <strong>Check association documents</strong>
+              <p class="muted" style="margin:4px 0 0">Find recorded declarations, unpaid assessments, and any state super-lien statute.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="title">
+            <input type="checkbox" aria-label="Mark item 9 done">
+            <div>
+              <strong>Read the recorded chain</strong>
+              <p class="muted" style="margin:4px 0 0">Mortgages, judgments, and lis pendens show who must be noticed and what a later buyer may still fight about.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="landuse">
+            <input type="checkbox" aria-label="Mark item 10 done">
+            <div>
+              <strong>Check zoning, flood, and wetlands</strong>
+              <p class="muted" style="margin:4px 0 0">A cheap lot that cannot be used as assumed can erase the apparent discount.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="occupy">
+            <input type="checkbox" aria-label="Mark item 11 done">
+            <div>
+              <strong>Drive by without trespassing</strong>
+              <p class="muted" style="margin:4px 0 0">Note occupancy, condition, and whether a neighbor is using the land.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="money">
+            <input type="checkbox" aria-label="Mark item 12 done">
+            <div>
+              <strong>Confirm deposit and payment clocks</strong>
+              <p class="muted" style="margin:4px 0 0">Write the county's registration, deposit, and balance deadlines from the official sale page.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="surplus">
+            <input type="checkbox" aria-label="Mark item 13 done">
+            <div>
+              <strong>Note surplus or excess proceeds rules</strong>
+              <p class="muted" style="margin:4px 0 0">If you are the former owner or a junior lienholder, the claim deadline is a different calendar from the auction.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <div class="check-row" data-check-id="quiet">
+            <input type="checkbox" aria-label="Mark item 14 done">
+            <div>
+              <strong>Plan title clearing</strong>
+              <p class="muted" style="margin:4px 0 0">Ask a local title company what it would need before insuring a later sale.</p>
+              <label>Status
+                <select>
+                  <option value="open">Open</option>
+                  <option value="clear">Checked, no issue found</option>
+                  <option value="flag">Flag for follow-up</option>
+                  <option value="unknown">Unknown / not verified</option>
+                </select>
+              </label>
+              <textarea placeholder="Notes, source URL, or what is still missing"></textarea>
+            </div>
+          </div>
+          <p class="no-print" style="margin-top:18px">
+            <button class="btn btn-navy" type="button" id="print-checklist">Print summary</button>
+            <button class="btn btn-gold" type="button" id="download-checklist">Download summary</button>
+            <button class="btn btn-ghost" type="button" id="reset-checklist" style="color:inherit;border-color:#ccc">Reset</button>
+          </p>
+        </div>
+        <aside class="tool-panel">
+          <h2>Printable summary</h2>
+          <pre id="checklist-summary" class="disclaimer-box" style="max-height:none;white-space:pre-wrap"></pre>
+          <p class="muted">Related reading: <a href="../due-diligence/">due diligence guides</a> and the <a href="../guides/florida-tax-deed-due-diligence-checklist">Florida checklist article</a>.</p>
+        </aside>
+      </form>
+    </div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Tax Deed Pack</strong>
+        <p>Independent educational reference on US tax deed and tax lien sales, operated by Joshua Israel Ventures LLC.</p>
+      </div>
+      <div>
+        <a href="../guides/tax-deed-vs-tax-lien">Tax deed vs tax lien</a><br>
+        <a href="../states/florida">Florida tax deed guide</a><br>
+        <a href="../tools/due-diligence-checklist">Due diligence checklist</a><br>
+        <a href="../tools/max-bid-calculator">Carrying cost calculator</a><br>
+        <a href="../about">About</a>
+      </div>
+      <div>
+        <a href="../editorial">Editorial policy</a><br>
+        <a href="../disclaimer">Disclaimer</a><br>
+        <a href="../privacy">Privacy</a><br>
+        <a href="../terms">Terms</a><br>
+        <a href="../contact/">Contact</a><br>
+        <a href="../order">Optional custom research</a>
+      </div>
+    </div>
+    <div class="legal-footer" style="text-align:center;font-size:0.95rem;line-height:1.6;margin:1.25rem auto;max-width:900px;padding:0 16px;"><p style="margin:0 0 6px;">&copy; 2026 Joshua Israel Ventures LLC. All rights reserved. Tax Deed Pack is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company. Informational only; not legal, tax, or investment advice.</p><p style="margin:0;"><a href="../terms">Terms</a> &middot; <a href="../privacy">Privacy</a> &middot; <a href="../disclaimer">Disclaimer</a> &middot; <a href="../contact/">Contact</a> &middot; <a href="../editorial">Editorial policy</a> &middot; <a href="../image-policy">Image policy</a> &middot; <a href="../order">Optional custom research</a></p></div>
+  </footer>
+  <script src="../assets/js/site.js"></script>
+<!-- GoatCounter analytics -->
+<script data-goatcounter="https://taxdeedpack.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "db9e79b7b3714930a77698b5920f2702"}'></script>
+  <script src="../assets/js/checklist-tool.js"></script>
+</body>
+</html>

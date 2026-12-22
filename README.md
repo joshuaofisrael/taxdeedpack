@@ -1,6 +1,8 @@
 # taxdeedpack.com
 
-Production storefront and fulfillment API for the **Tax Deed Due Diligence Research Pack** sold by **Joshua Israel Ventures LLC**.
+Independent educational reference on US tax deed auctions, tax lien systems, county due diligence, redemption, and surplus funds, operated by **Joshua Israel Ventures LLC**.
+
+The public site is a free guide library with browser tools. An optional custom research pack remains available on `/order` through the existing Stripe payment link. That offer is secondary and is not part of the main navigation.
 
 - Price: **$149 USD per property**
 - Delivery: PDF emailed to the buyer
