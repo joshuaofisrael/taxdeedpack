@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="N-JAEAsyhSiDq1E6UAgzFEYdQvPS5l9eUC_9k7pfuW0">
+  <title>Tax Deed Carrying Cost and Bid Ceiling Worksheet | Tax Deed Pack</title>
+  <meta name="description" content="Free client-side worksheet for tax deed carrying costs: planned bid, remaining government liens, quiet title, rehab, holding months, and a resale figure you enter.">
+  <link rel="canonical" href="https://taxdeedpack.com/tools/max-bid-calculator">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Tax Deed Carrying Cost and Bid Ceiling Worksheet | Tax Deed Pack">
+  <meta property="og:description" content="Free client-side worksheet for tax deed carrying costs: planned bid, remaining government liens, quiet title, rehab, holding months, and a resale figure you enter.">
+  <meta property="og:url" content="https://taxdeedpack.com/tools/max-bid-calculator">
+  <meta property="og:site_name" content="Tax Deed Pack">
+  <meta property="og:image" content="https://taxdeedpack.com/assets/img/property-records-on-desk.webp">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap"></noscript>
+  <link rel="stylesheet" href="../assets/css/site.css?v=guidehub2">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-702DE55215"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-702DE55215');
+</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../">
+        <div>
+          <strong>Tax Deed Pack</strong>
+          <span>US tax sale reference</span>
+        </div>
+      </a>
+      <button class="menu-toggle" type="button" data-menu-toggle>Menu</button>
+      <nav class="nav" data-nav>
+        <a href="../guides/">Guides</a>
+        <a href="../states/">States</a>
+        <a href="../due-diligence/">Due diligence</a>
+        <a href="../tools/">Free tools</a>
+        <a href="../about">About</a>
+        <a href="../contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="about-hero"><div class="wrap">
+      <p class="kicker">Free browser tool</p>
+      <h1>Carrying-cost and bid-ceiling worksheet</h1>
+      <p class="lede" style="color:inherit">Type your own numbers. The sheet adds cash costs and compares them with a resale figure you supply. It does not appraise the parcel and it does not recommend a bid.</p>
+    </div></section>
+    <section><div class="wrap tool-layout">
+      <form id="bid-form" class="tool-panel">
+        <h2>Your figures</h2>
+        <label for="openingBid">Published opening bid or back-tax figure</label>
+        <input id="openingBid" type="number" min="0" step="1" value="8000">
+        <label for="plannedBid">Planned bid you want to test</label>
+        <input id="plannedBid" type="number" min="0" step="1" value="12000">
+        <label for="survivingGovLiens">Government or special-district liens that may remain</label>
+        <input id="survivingGovLiens" type="number" min="0" step="1" value="1500">
+        <label for="hoaCatchup">Association catch-up you expect to pay after taking title</label>
+        <input id="hoaCatchup" type="number" min="0" step="1" value="0">
+        <label for="quietTitle">Quiet title or similar court cost estimate</label>
+        <input id="quietTitle" type="number" min="0" step="1" value="3500">
+        <label for="titleWork">Title search, exam, or insurance estimate</label>
+        <input id="titleWork" type="number" min="0" step="1" value="800">
+        <label for="rehab">Rehab, cleanout, or lot-clearing estimate</label>
+        <input id="rehab" type="number" min="0" step="1" value="4000">
+        <label for="monthlyCarry">Monthly holding cost (tax, insurance, utilities, lawn)</label>
+        <input id="monthlyCarry" type="number" min="0" step="1" value="250">
+        <label for="holdMonths">Months you expect to hold</label>
+        <input id="holdMonths" type="number" min="0" step="1" value="8">
+        <label for="targetResale">Resale figure you want to test</label>
+        <input id="targetResale" type="number" min="0" step="1" value="45000">
+        <label for="sellingCostsPct">Selling costs, percent of that resale figure</label>
+        <input id="sellingCostsPct" type="number" min="0" step="0.1" value="8">
+        <label for="targetMarginPct">Margin you want left after those costs, percent of resale</label>
+        <input id="targetMarginPct" type="number" min="0" step="0.1" value="20">
+        <p class="no-print"><button class="btn btn-navy" type="button" id="print-calc">Print worksheet</button></p>
+      </form>
+      <aside class="tool-panel">
+        <h2>Worksheet result</h2>
+        <table class="result-table">
+          <tr><th>Holding cost</th><td class="money" id="out-carry"></td></tr>
+          <tr><th>Total cash in at the planned bid</th><td class="money" id="out-cash-in"></td></tr>
+          <tr><th>Selling costs</th><td class="money" id="out-sell-costs"></td></tr>
+          <tr><th>Net after selling costs</th><td class="money" id="out-net"></td></tr>
+          <tr><th>Difference after cash in</th><td class="money" id="out-profit"></td></tr>
+          <tr><th>Difference as percent of resale figure</th><td class="money" id="out-margin"></td></tr>
+          <tr><th>Worksheet ceiling for the planned bid</th><td class="money" id="out-ceiling"></td></tr>
+        </table>
+        <p id="out-note" class="callout"></p>
+        <p class="muted">All outputs are labeled hypotheticals from numbers you typed. They are not a recommended or maximum bid, not an appraisal, and not investment advice.</p>
+      </aside>
+    </div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Tax Deed Pack</strong>
+        <p>Independent educational reference on US tax deed and tax lien sales, operated by Joshua Israel Ventures LLC.</p>
+      </div>
+      <div>
+        <a href="../guides/tax-deed-vs-tax-lien">Tax deed vs tax lien</a><br>
+        <a href="../states/florida">Florida tax deed guide</a><br>
+        <a href="../tools/due-diligence-checklist">Due diligence checklist</a><br>
+        <a href="../tools/max-bid-calculator">Carrying cost calculator</a><br>
+        <a href="../about">About</a>
+      </div>
+      <div>
+        <a href="../editorial">Editorial policy</a><br>
+        <a href="../disclaimer">Disclaimer</a><br>
+        <a href="../privacy">Privacy</a><br>
+        <a href="../terms">Terms</a><br>
+        <a href="../contact/">Contact</a><br>
+        <a href="../order">Optional custom research</a>
+      </div>
+    </div>
+    <div class="legal-footer" style="text-align:center;font-size:0.95rem;line-height:1.6;margin:1.25rem auto;max-width:900px;padding:0 16px;"><p style="margin:0 0 6px;">&copy; 2026 Joshua Israel Ventures LLC. All rights reserved. Tax Deed Pack is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company. Informational only; not legal, tax, or investment advice.</p><p style="margin:0;"><a href="../terms">Terms</a> &middot; <a href="../privacy">Privacy</a> &middot; <a href="../disclaimer">Disclaimer</a> &middot; <a href="../contact/">Contact</a> &middot; <a href="../editorial">Editorial policy</a> &middot; <a href="../image-policy">Image policy</a> &middot; <a href="../order">Optional custom research</a></p></div>
+  </footer>
+  <script src="../assets/js/site.js"></script>
+<!-- GoatCounter analytics -->
+<script data-goatcounter="https://taxdeedpack.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "db9e79b7b3714930a77698b5920f2702"}'></script>
+  <script src="../assets/js/bid-calculator.js"></script>
+</body>
+</html>

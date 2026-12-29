@@ -11,11 +11,20 @@ describe("site disclaimer copy", () => {
     expect(source).toContain("not acting as licensed real estate appraisers or real estate brokers");
   });
 
-  it("lists preferred partner URLs on the home page", () => {
+  it("keeps the homepage as a free guide hub", () => {
     const home = readFileSync("site/index.html", "utf8");
-    expect(home).toContain("https://www.titleandabstract.com");
-    expect(home).toContain("https://www.ustaxdeedsolutions.com");
-    expect(home).toContain("Preferred partners");
+    expect(home).toContain("US tax sale reference");
+    expect(home).toContain("tools/due-diligence-checklist");
+    expect(home).toContain("Joshua Israel Ventures LLC");
+    expect(home).not.toContain("Order for $149");
     expect(home.toLowerCase()).not.toContain("london");
+  });
+
+  it("keeps the existing Stripe payment link on the optional order page", () => {
+    const order = readFileSync("site/order.html", "utf8");
+    const config = readFileSync("site/assets/js/config.js", "utf8");
+    expect(order).toContain("order-form");
+    expect(order).toContain("Pay $149 with Stripe");
+    expect(config).toContain("https://buy.stripe.com/28E5kE0jS9ole87d6wb3r1u");
   });
 });
