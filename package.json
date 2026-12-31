@@ -14,6 +14,7 @@
     "sample:pdf": "tsx scripts/generate-sample-pdf.ts",
     "simulate:fulfill": "tsx scripts/simulate-fulfillment.ts",
     "compliance:scan": "tsx scripts/compliance-scan.ts",
+    "build:counties": "python3 scripts/build-county-pages.py",
     "deploy:worker": "wrangler deploy",
     "fulfill:github": "tsx scripts/fulfill-github-order.ts"
   },

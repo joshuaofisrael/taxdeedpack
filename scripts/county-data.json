@@ -1,0 +1,318 @@
+{
+  "updated": "2026-12-31",
+  "state_statutes": {
+    "chapter": {
+      "label": "Florida Statutes Chapter 197 (Tax Collections, Sales, and Liens)",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/Chapter197"
+    },
+    "redemption": {
+      "label": "Florida Statutes 197.472 (Redemption of tax certificates)",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/197.472",
+      "summary": "A person may redeem a tax certificate at any time after the certificate is issued and before a tax deed is issued, unless full payment for a tax deed (including documentary stamps and recording fees) has already been made to the clerk. The redeemer pays the tax collector the face amount plus interest, costs, and charges. When earned interest is less than 5 percent of face amount, a mandatory minimum interest of 5 percent applies, except for certificates with a zero percent interest rate bid."
+    },
+    "application": {
+      "label": "Florida Statutes 197.502 (Application for obtaining tax deed)",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/197.502",
+      "summary": "A tax certificate holder may apply for a tax deed after two years have elapsed since April 1 of the year the certificate was issued, and before the certificate is void under statute. The clerk then notices and schedules the public auction."
+    },
+    "auction": {
+      "label": "Florida Statutes 197.542 (Sale at public auction)",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/197.542",
+      "summary": "Advertised land is sold at public auction by the clerk (or deputy) of the county where the property sits, on the date, time, and location in the published notice during regular clerk hours. The certificateholder's opening bid covers redemption amounts, costs, and statutory interest. Homestead parcels require the additional homestead component described in 197.502."
+    },
+    "surplus": {
+      "label": "Florida Statutes 197.582 (Disbursement of proceeds of sale)",
+      "url": "https://www.flsenate.gov/Laws/Statutes/2026/197.582",
+      "summary": "When a third party outbids the certificateholder, the clerk pays the certificateholder and related statutory amounts first. Remaining surplus is applied to governmental liens of record, then held for the benefit of persons described in 197.522(1)(a) (with statutory exceptions). The clerk mails a Notice of Surplus Funds form. Claimants have 120 days from the date of that notice to file a written, notarized claim. Lienholder claims filed after the 120-day deadline are barred. The statute supplies the claim form and requires the mailed notice to include a claim form."
+    }
+  },
+  "counties": [
+    {
+      "slug": "hillsborough-fl",
+      "name": "Hillsborough",
+      "question": "Which Hillsborough County tax deed auction rules apply?",
+      "office": "Hillsborough County Clerk of the Circuit Court",
+      "venue": "Online at hillsborough.realtaxdeed.com",
+      "schedule_rules": [
+        "The Clerk FAQ states tax deed sales are held on Thursdays at 10:00 a.m. online.",
+        "Bidders research before bidding. The Clerk lists folio numbers and does not advise on condition.",
+        "Deposit before bidding: 5% of the bid or $200, whichever is greater (nonrefundable).",
+        "Full payment, including documentary stamps and recording fees, is due by 10:00 a.m. the next business day (online, or cash or cashier's check to the Clerk).",
+        "If full payment is not made, the Clerk cancels bids, re-advertises, and applies the deposit to costs."
+      ],
+      "official_pages": [
+        {"title": "Hillsborough Clerk tax deed sales FAQ", "url": "https://www.hillsclerk.com/taxdeeds"},
+        {"title": "Clerk public access tax deed search", "url": "https://publicaccess.hillsclerk.com/TD/"},
+        {"title": "Online auction (RealAuction)", "url": "https://www.hillsborough.realtaxdeed.com"}
+      ],
+      "surplus_county_note": "Follow the statewide Notice of Surplus Funds and 120-day claim process in Florida Statutes 197.582. Confirm any Hillsborough Clerk surplus or overbid instructions on the Clerk tax deed pages before filing a claim.",
+      "fold_auctions": ["hillsborough-fl-tax-deed-sale-october-15-2026.html"]
+    },
+    {
+      "slug": "lee-fl",
+      "name": "Lee",
+      "question": "Which Lee County tax deed auction rules apply?",
+      "office": "Lee County Clerk of Court",
+      "venue": "Online at lee.realtaxdeed.com",
+      "schedule_rules": [
+        "Sales are conducted online through RealAuction on the Clerk's tax deed calendar.",
+        "Confirm the current deposit, registration, and payment cutoffs on the Clerk tax deed sales and FAQ pages before each sale.",
+        "Sales are governed by Chapter 197, Florida Statutes, as stated by the Clerk."
+      ],
+      "official_pages": [
+        {"title": "Lee Clerk tax deed sales", "url": "https://www.leeclerk.org/departments/courts/property-sales/tax-deed-sales"},
+        {"title": "Lee Clerk tax deed FAQ", "url": "https://www.leeclerk.org/i-want-to/ask/frequently-asked-questions/tax-deed-sales"},
+        {"title": "Online auction (RealAuction)", "url": "https://www.lee.realtaxdeed.com"}
+      ],
+      "surplus_county_note": "Use Florida Statutes 197.582 for surplus notice and the 120-day claim window. Check the Lee Clerk tax deed pages for any county claim packet or mailing address.",
+      "keep_auctions": ["lee-fl-tax-deed-sale-october-20-2026.html"]
+    },
+    {
+      "slug": "gulf-fl",
+      "name": "Gulf",
+      "question": "Which Gulf County tax deed auction rules apply?",
+      "office": "Gulf County Clerk of Courts",
+      "venue": "In person in the front lobby of the Courthouse in Port St. Joe, Florida",
+      "schedule_rules": [
+        "The Clerk states auctions start at 11:00 a.m. EST and continue until scheduled auctions are completed.",
+        "Sales are held in the front lobby of the Courthouse in Port St. Joe.",
+        "The Clerk states there are no escrow accounts; cash or certified funds are required for a five (5) percent winning-bid deposit.",
+        "The Clerk publishes a current tax deeds sales and surplus/overbids list; parcel status can change when certificates redeem.",
+        "Sales are governed by Chapter 197, Florida Statutes, per the Clerk. The Clerk states a tax deed does not warrant clear and marketable title."
+      ],
+      "official_pages": [
+        {"title": "Gulf Clerk tax deeds sales and surplus page", "url": "https://www.gulfclerk.com/courts/tax-deeds/"}
+      ],
+      "surplus_county_note": "The Gulf Clerk tax deeds page covers sales and surplus/overbids together. Statewide claim timing and the notarized claim form still come from Florida Statutes 197.582 (120 days from the clerk notice).",
+      "keep_auctions": ["gulf-fl-tax-deed-sale-october-28-2026.html"]
+    },
+    {
+      "slug": "collier-fl",
+      "name": "Collier",
+      "question": "Which Collier County tax deed auction rules apply?",
+      "office": "Collier County Clerk of the Circuit Court",
+      "venue": "Collier County Courthouse, 1st Floor, Multi-Purpose Room (Government complex)",
+      "schedule_rules": [
+        "The Clerk states auctions are held on Mondays as needed at 1:00 p.m. (subject to change).",
+        "The Clerk publishes each Tax Deed legal notice on its website for four consecutive weeks before the auction.",
+        "Confirm deposit, 24-hour payment, and buyer-beware rules on the Clerk tax deed sales materials before attending.",
+        "Sales are governed by Chapter 197, Florida Statutes, per the Clerk."
+      ],
+      "official_pages": [
+        {"title": "Collier Clerk tax deed sales", "url": "https://www.collierclerk.com/tax-deed-sales/"},
+        {"title": "Search upcoming sales list", "url": "https://www.collierclerk.com/tax-deed-sales/search-upcoming-sales-list/"},
+        {"title": "Clerk tax deeds PDF guide", "url": "https://collierclerk.com/wp-content/uploads/Tax-Deeds.pdf"}
+      ],
+      "surplus_county_note": "After a sale that produces excess proceeds, Florida Statutes 197.582 controls notice and the 120-day claim deadline. Confirm any Collier Clerk surplus instructions with the Clerk office that holds the file.",
+      "fold_auctions": ["collier-fl-tax-deed-sale-october-19-2026.html"]
+    },
+    {
+      "slug": "orange-fl",
+      "name": "Orange",
+      "question": "Which Orange County tax deed auction rules apply?",
+      "office": "Orange County Comptroller (not the Clerk of Courts)",
+      "venue": "Online only at orange.realtaxdeed.com",
+      "schedule_rules": [
+        "Sales are conducted exclusively online through RealAuction.",
+        "The Comptroller FAQ requires registration and a wire deposit by 4:00 p.m. the day before the auction.",
+        "Minimum deposit: $200 or 5% of the highest intended bid; bidding is limited to deposit funds.",
+        "Balance is due within 24 hours via the RealAuction invoice and wire, or in person at 109 East Church Street, Suite 300, Orlando, FL 32801 by cashier's check, money order, or cash, plus recording fees and documentary stamps.",
+        "An unpaid sale is void and re-advertised once; the deposit is forfeited and the bidder is banned for at least one year (Comptroller FAQ)."
+      ],
+      "official_pages": [
+        {"title": "Orange County Comptroller tax deed sales", "url": "https://www.occompt.com/191/Tax-Deed-Sales"},
+        {"title": "Comptroller tax deed sales FAQ", "url": "https://www.occompt.com/194/Tax-Deed-Sales-FAQ"},
+        {"title": "Online auction (RealAuction)", "url": "https://orange.realtaxdeed.com"},
+        {"title": "Orange County Property Appraiser", "url": "https://www.ocpafl.org"}
+      ],
+      "surplus_county_note": "Orange uses the Comptroller rather than the Clerk for tax deed sales. Surplus disbursement and the 120-day claim window still follow Florida Statutes 197.582. Use the Comptroller tax deed contacts for any county claim packet.",
+      "keep_auctions": ["orange-fl-tax-deed-sale-november-5-2026.html"]
+    },
+    {
+      "slug": "osceola-fl",
+      "name": "Osceola",
+      "question": "Which Osceola County tax deed auction rules apply?",
+      "office": "Osceola County Clerk of the Circuit Court and County Comptroller",
+      "venue": "Online only at osceola.realtaxdeed.com",
+      "schedule_rules": [
+        "Sales are online at osceola.realtaxdeed.com.",
+        "The Clerk has posted sale lists and deposit deadlines for noticed sales (example: deposit by 3:00 p.m. the day before; 5% or $200, non-refundable).",
+        "Balance is due within 24 hours, with documentary stamps calculated on the high bid as the Clerk publishes.",
+        "Notices state the property is sold subject to any additional outstanding taxes."
+      ],
+      "official_pages": [
+        {"title": "Osceola Clerk tax deeds", "url": "https://osceolaclerk.com/tax-deeds/"},
+        {"title": "Online auction (RealAuction)", "url": "https://www.osceola.realtaxdeed.com"}
+      ],
+      "surplus_county_note": "Confirm surplus or overbid claim steps with the Osceola Clerk tax deeds office. Statewide, Florida Statutes 197.582 requires a Notice of Surplus Funds and a 120-day written claim period.",
+      "keep_auctions": ["osceola-fl-tax-deed-sale-november-10-2026.html"]
+    },
+    {
+      "slug": "seminole-fl",
+      "name": "Seminole",
+      "question": "Which Seminole County tax deed auction rules apply?",
+      "office": "Seminole County Clerk of the Circuit Court and Comptroller",
+      "venue": "Online at seminole.realtaxdeed.com",
+      "schedule_rules": [
+        "The Clerk states it is responsible for tax deed sales under Chapter 197, Florida Statutes.",
+        "A tax certificate holder applies for a tax deed through the Tax Collector; the Clerk states no court case is filed for that application path.",
+        "Sales run online at seminole.realtaxdeed.com; tax deed case files are on the Clerk RealTDM site.",
+        "Clerk materials describe fees paid at the sale and the high bid due within 24 hours in cash or a guaranteed instrument.",
+        "The Clerk publishes a buyer-beware title statement on its tax deed materials."
+      ],
+      "official_pages": [
+        {"title": "Seminole Clerk tax deed sales", "url": "https://www.seminoleclerk.org/tax-deed-sales/"},
+        {"title": "Online auction (RealAuction)", "url": "https://seminole.realtaxdeed.com/"}
+      ],
+      "surplus_county_note": "Use Florida Statutes 197.582 for surplus notice and claims. Confirm any Seminole Clerk surplus mailing address or packet with the Clerk tax deed contacts on the official page.",
+      "keep_auctions": ["seminole-fl-tax-deed-sale-november-12-2026.html"]
+    },
+    {
+      "slug": "volusia-fl",
+      "name": "Volusia",
+      "question": "Which Volusia County tax deed auction rules apply?",
+      "office": "Volusia County Clerk of the Circuit Court",
+      "venue": "Online at volusia.realtaxdeed.com",
+      "schedule_rules": [
+        "The Clerk runs online sales at 9:00 a.m. ET on the advertised date.",
+        "Each item is auctioned in order of certificate number and sold to the highest bidder.",
+        "Each sale is advertised once a week for four consecutive weeks in The West Volusia Beacon, per the Clerk.",
+        "Opening bid includes outstanding certificates, delinquent taxes paid, fees, costs, and interest, and can change without notice.",
+        "The Clerk cites Chapter 197, Florida Statutes, and Department of Revenue rule 12D-13.060 onward."
+      ],
+      "official_pages": [
+        {"title": "Volusia Clerk tax deeds", "url": "https://www.clerk.org/tax-deeds.aspx"},
+        {"title": "Online auction (RealAuction)", "url": "https://www.volusia.realtaxdeed.com"}
+      ],
+      "surplus_county_note": "Florida Statutes 197.582 controls surplus notice and the 120-day claim deadline. Confirm Volusia Clerk Tax Deed Department claim instructions at the Courthouse contacts listed on the Clerk tax deeds page.",
+      "fold_auctions": ["volusia-fl-tax-deed-sale-november-17-2026.html"]
+    },
+    {
+      "slug": "pinellas-fl",
+      "name": "Pinellas",
+      "question": "Which Pinellas County tax deed auction rules apply?",
+      "office": "Pinellas County Clerk of the Circuit Court and Comptroller",
+      "venue": "Online at pinellas.realtaxdeed.com",
+      "schedule_rules": [
+        "The Clerk starts online tax deed sales at 11:00 a.m.",
+        "Deposit: $200.00 or 5% of the highest bid, whichever is greater, for each property you may bid on.",
+        "Published notices state the deposit is nonrefundable and must be deposited as the notice requires.",
+        "Balance is due within 24 hours of the advertised sale time, per Clerk materials.",
+        "Clerk fee materials list a tax deed application fee and registry fees on funds received into the court registry."
+      ],
+      "official_pages": [
+        {"title": "Pinellas Clerk tax deed sales information card (PDF)", "url": "https://www.mypinellasclerk.org/Portals/0/Info%20Cards/TaxDeedSales.pdf"},
+        {"title": "Pinellas tax deed sales portal", "url": "https://taxdeedsales.mypinellasclerk.org/"},
+        {"title": "Clerk fee schedule", "url": "https://www.mypinellasclerk.gov/Home/Fee-Schedule"},
+        {"title": "Online auction (RealAuction)", "url": "https://www.pinellas.realtaxdeed.com"}
+      ],
+      "surplus_county_note": "Surplus claims follow Florida Statutes 197.582 (notice plus 120 days to file a notarized claim). Confirm any Pinellas Clerk surplus form or portal steps on the Clerk tax deed pages.",
+      "keep_auctions": ["pinellas-fl-tax-deed-sale-november-18-2026.html"]
+    },
+    {
+      "slug": "polk-fl",
+      "name": "Polk",
+      "question": "Which Polk County tax deed auction rules apply?",
+      "office": "Polk County Clerk of Courts",
+      "venue": "Online only at polk.realtaxdeed.com",
+      "schedule_rules": [
+        "Sales are held on the third Thursday of each month at 9:30 a.m.; if that Thursday is a holiday, the sale moves to the third Wednesday.",
+        "Sales are online only through RealAuction.",
+        "Bid increments are $100 or more.",
+        "Opening bid includes amounts required to redeem certificates or taxes that became delinquent after the application and can change without notice.",
+        "Clerk materials describe a 5% or $200 deposit when you win and a next-business-day payment deadline (confirm the posted hour on the Clerk page)."
+      ],
+      "official_pages": [
+        {"title": "Polk Clerk tax deeds", "url": "https://www.polkclerkfl.gov/189/Tax-Deeds"},
+        {"title": "Online auction (RealAuction)", "url": "https://polk.realtaxdeed.com"}
+      ],
+      "surplus_county_note": "Use Florida Statutes 197.582 for the Notice of Surplus Funds and 120-day claim period. Confirm Polk Clerk Tax Deed Department claim mailing details on the Clerk tax deeds page.",
+      "keep_auctions": ["polk-fl-tax-deed-sale-november-19-2026.html"]
+    },
+    {
+      "slug": "sarasota-fl",
+      "name": "Sarasota",
+      "question": "Which Sarasota County tax deed auction rules apply?",
+      "office": "Sarasota County Clerk of the Circuit Court and County Comptroller",
+      "venue": "Online at sarasota.realtaxdeed.com",
+      "schedule_rules": [
+        "The Clerk runs tax deed auctions online Monday through Friday on the auction calendar.",
+        "Deposit: 5% of your winning bid or $200.00, whichever is greater, available in your auction account before the auction starts, for each property you intend to win.",
+        "Balance is due by the date and time in the winning confirmation email; the Clerk suggests wire transfer.",
+        "Florida Statutes 197.542 sets a 24-hour payment framework (excluding weekends and holidays as the statute applies); always confirm the Clerk email deadline."
+      ],
+      "official_pages": [
+        {"title": "Sarasota Clerk tax deed auctions", "url": "https://www.sarasotaclerk.com/Home-and-Property/Tax-Deeds/Tax-Deed-Auctions"},
+        {"title": "Tax deed auction FAQs", "url": "https://www.sarasotaclerk.com/Home-and-Property/Tax-Deeds/Tax-Deed-Auctions/Tax-Deed-Auction-FAQs"},
+        {"title": "Online auction (RealAuction)", "url": "https://www.sarasota.realtaxdeed.com"},
+        {"title": "Florida Statutes 197.542", "url": "https://www.flsenate.gov/Laws/Statutes/2026/197.542"}
+      ],
+      "surplus_county_note": "Florida Statutes 197.582 controls surplus notice and claims. Confirm Sarasota Clerk surplus or overbid instructions with the Clerk contacts published on the tax deed auction pages.",
+      "fold_auctions": ["sarasota-fl-tax-deed-sales-november-4-5-2026.html"]
+    },
+    {
+      "slug": "pasco-fl",
+      "name": "Pasco",
+      "question": "Which Pasco County tax deed auction rules apply?",
+      "office": "Pasco County Clerk and Comptroller",
+      "venue": "Online at pasco.realtaxdeed.com",
+      "schedule_rules": [
+        "The Clerk holds tax deed sales on Thursdays, monthly as necessary, starting at 10:00 a.m., and posts a sale list online.",
+        "Register on RealAuction and place a deposit before the sale.",
+        "Clerk materials describe a deposit of 5% of the estimated bid or $200, with ACH settlement timing that can take five business days.",
+        "Confirm wired balance and same-day cutoffs on the Clerk fees and tax deed pages before funding a bid."
+      ],
+      "official_pages": [
+        {"title": "Pasco Clerk tax deed sales", "url": "https://www.pascoclerk.com/201/Tax-Deed-Sales"},
+        {"title": "Fees and costs", "url": "https://pascoclerk.com/204/Fees-Costs"},
+        {"title": "Public tax deed info", "url": "https://app.pascoclerk.com/public-sup-svcs-tax-deed-info.asp"},
+        {"title": "Online auction (RealAuction)", "url": "https://pasco.realtaxdeed.com"}
+      ],
+      "surplus_county_note": "Florida Statutes 197.582 sets the surplus notice form and 120-day claim deadline. Confirm Pasco Clerk surplus claim routing on the Clerk tax deed pages.",
+      "keep_auctions": ["pasco-fl-tax-deed-sale-december-3-2026.html"]
+    },
+    {
+      "slug": "marion-fl",
+      "name": "Marion",
+      "question": "Which Marion County tax deed auction rules apply?",
+      "office": "Marion County Clerk of Court and Comptroller",
+      "venue": "Online at marion.realtaxdeed.com",
+      "schedule_rules": [
+        "Sales are online at marion.realtaxdeed.com.",
+        "Clerk information sheets describe a deposit of $200 or 5% of the anticipated bid due before the sale (example: the Monday before a Wednesday sale).",
+        "Balance is due within 24 hours.",
+        "The Clerk states it does not provide street addresses on the sale materials.",
+        "Clerk materials state governmental liens not satisfied in full from surplus survive the tax deed, and land is sold subject to current taxes."
+      ],
+      "official_pages": [
+        {"title": "Marion Clerk tax deed sales", "url": "https://www.marioncountyclerk.org/departments/records-recording/tax-deeds-and-lands-available-for-taxes/tax-deed-sales/"},
+        {"title": "2026 information sheet (PDF)", "url": "https://www.marioncountyclerk.org/uploads/2026/03/2026-Information-Sheet.pdf"},
+        {"title": "Online auction (RealAuction)", "url": "https://marion.realtaxdeed.com"}
+      ],
+      "surplus_county_note": "Marion Clerk materials discuss surplus as the path that can pay governmental liens in part. Claimants still follow Florida Statutes 197.582 notice and 120-day filing rules; confirm the Clerk claim packet on the tax deed pages.",
+      "fold_auctions": ["marion-fl-tax-deed-sale-december-9-2026.html"]
+    },
+    {
+      "slug": "brevard-fl",
+      "name": "Brevard",
+      "question": "Which Brevard County tax deed auction rules apply?",
+      "office": "Brevard County Clerk of Court and Comptroller",
+      "venue": "Online at brevard.realforeclose.com",
+      "schedule_rules": [
+        "Sales run online through RealAuction; bidders must register and have sufficient funds deposited.",
+        "Clerk FAQ materials describe a deposit of $200 or 5% of the bid, with the balance due by noon the next business day (confirm the current FAQ).",
+        "Sale information is published in The Weekly Eagle, per the Clerk.",
+        "Files with a sale date on or after 12/17/2020 are viewable in RealTDM Public.",
+        "The Clerk states governmental liens and judgments survive the tax deed and are paid as far as possible from overbid money; unpaid amounts survive."
+      ],
+      "official_pages": [
+        {"title": "Brevard Clerk tax deed sales", "url": "https://www.brevardclerk.us/tax-deed-sales"},
+        {"title": "Tax deeds and auctions", "url": "https://www.brevardclerk.us/services/clerk-services/property-sales/tax-deeds-auctions/"},
+        {"title": "Tax deed sales FAQs", "url": "https://www.brevardclerk.us/services/clerk-services/property-sales/tax-deeds-auctions/tax-deed-sales-faqs/"},
+        {"title": "Online auction (RealAuction)", "url": "https://brevard.realforeclose.com"}
+      ],
+      "surplus_county_note": "Brevard Clerk materials discuss overbid money used toward governmental liens and judgments that remain after the deed. Former owners and lienholders still use the Florida Statutes 197.582 Notice of Surplus Funds process and 120-day claim window unless a later statute change says otherwise.",
+      "keep_auctions": ["brevard-fl-tax-deed-sale-december-10-2026.html"]
+    }
+  ]
+}
