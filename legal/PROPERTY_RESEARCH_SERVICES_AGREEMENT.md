@@ -122,7 +122,7 @@ THIS EXCLUSION INCLUDES, WITHOUT LIMITATION, LOST PROFITS, LOST INVESTMENT RETUR
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IF COMPANY IS FOUND LIABLE NOTWITHSTANDING THE DISCLAIMERS, RELEASES, AND OTHER LIMITATIONS CONTAINED IN THIS AGREEMENT, COMPANY'S TOTAL AGGREGATE LIABILITY ARISING FROM OR RELATING TO A PARTICULAR REPORT OR ORDER, UNDER ANY THEORY OF LIABILITY, SHALL NOT EXCEED THE TOTAL AMOUNT ACTUALLY PAID TO COMPANY FOR THAT PARTICULAR REPORT OR ORDER.
 
-For a report purchased for $149, the contractual liability cap is therefore $149, subject to any liability that applicable law does not permit the parties to limit.
+Research packs are priced per parcel, quoted after review. The contractual liability cap is the amount actually paid for that pack, subject to any liability that applicable law does not permit the parties to limit.
 
 The parties acknowledge that the price of the Services reflects this allocation of risk and that Company would not provide the Services at the stated price without these limitations.
 

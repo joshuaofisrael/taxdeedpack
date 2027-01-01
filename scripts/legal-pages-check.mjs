@@ -20,7 +20,9 @@ const report = readFileSync("LEGAL_GATE_REPORT.md", "utf8");
 
 check("hold-flag-true", hold.includes("LEGAL_HOLD_PAID_REPORTS = true"), "legal-hold.js enabled");
 check("request-form", order.includes('id="request-form"') && order.includes("formsubmit.co"), "order page is FormSubmit request form");
-check("request-ack", order.includes("request_ack") && /not a purchase/i.test(order), "acknowledgment present");
+check("request-ack", order.includes("request_ack") && /quote request, not a purchase/i.test(order), "acknowledgment present");
+check("quote-wording", order.includes("Request a quote") && order.includes("TaxDeedPack quote request") && order.includes("Get a quote"), "quote-request wording on order page");
+check("no-fixed-149", !/\$149/.test(order + terms), "no $149 fixed-price claim on order/terms");
 check("no-stripe-link", !/buy\.stripe\.com/i.test(order + config), "no Payment Link in order/config");
 check("worker-checkout-disabled", /On-site checkout is disabled/.test(worker), "Worker checkout disabled with form pointer");
 check("terms-manual-quote", /quoted after review/i.test(terms) && !/Payment is collected by Stripe/i.test(terms), "terms describe manual quote/invoice");

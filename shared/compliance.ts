@@ -133,7 +133,7 @@ export function buyerEmailText(input: {
     "This delivery is a research compilation only. It is not an appraisal, title product, or bid recommendation.",
     "",
     `Order ID: ${input.orderId}`,
-    "Amount paid: $149.00 USD",
+    "Amount paid: as invoiced after quote",
     "",
     "If you have questions, write to joshuaofisrael@gmail.com.",
     "",

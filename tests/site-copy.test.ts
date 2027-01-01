@@ -24,10 +24,13 @@ describe("site disclaimer copy", () => {
     const order = readFileSync("site/order.html", "utf8");
     const config = readFileSync("site/assets/js/config.js", "utf8");
     expect(order).toContain("request-form");
-    expect(order).toContain("Request a report");
+    expect(order).toContain("Request a quote");
     expect(order).toContain("https://formsubmit.co/4497ee41a1200e746e967998473d21da");
-    expect(order).toContain("TaxDeedPack report request");
+    expect(order).toContain("TaxDeedPack quote request");
     expect(order).toContain("request_ack");
+    expect(order).toContain("this is a quote request, not a purchase");
+    expect(order).toContain("Get a quote");
+    expect(order).not.toContain("$149");
     expect(order.toLowerCase()).not.toContain("buy.stripe.com");
     expect(order.toLowerCase()).not.toContain("pay $149 with stripe");
     expect(config).not.toContain("buy.stripe.com");
