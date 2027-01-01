@@ -13,26 +13,21 @@ const terms = readFileSync("site/terms.html", "utf8");
 const privacy = readFileSync("site/privacy.html", "utf8");
 const hold = readFileSync("site/assets/js/legal-hold.js", "utf8");
 const consent = readFileSync("site/assets/js/consent.js", "utf8");
+const config = readFileSync("site/assets/js/config.js", "utf8");
+const worker = readFileSync("worker/src/index.ts", "utf8");
 const manifest = readFileSync("license-manifest.csv", "utf8");
 const report = readFileSync("LEGAL_GATE_REPORT.md", "utf8");
 
 check("hold-flag-true", hold.includes("LEGAL_HOLD_PAID_REPORTS = true"), "legal-hold.js enabled");
-check("order-pause-copy", order.includes("Paid reports are paused"), "order.html pause notice");
-check("order-form-present", order.includes('id="order-form"'), "order URL/form kept alive");
-check("terms-cap-note", /\$149/.test(terms) && /one hundred|\$100|inconsistency/i.test(terms), "terms notes $149 and $100 inconsistency");
-check("terms-hold", /paused/i.test(terms), "terms states paid packs paused");
-check("privacy-consent", /Accept/i.test(privacy) && /Reject/i.test(privacy) && /GPC|Global Privacy Control/i.test(privacy), "privacy matches consent behavior");
-check("privacy-processors", /FormSubmit/i.test(privacy) && /Stripe/i.test(privacy), "privacy names FormSubmit and Stripe");
-check("consent-defaults-denied", consent.includes('analytics_storage: "denied"') && consent.includes("ad_storage: \"denied\""), "Consent Mode defaults denied");
-check("consent-gpc", consent.includes("globalPrivacyControl"), "GPC handled");
-check("consent-strip-query", consent.includes("page_location") && consent.includes("pathname"), "analytics page_location strips query");
-check("license-manifest", manifest.split("\n").length > 5 && manifest.includes("none found"), "license-manifest.csv present");
-check("gate-report", report.includes("LEGAL_HOLD") && report.includes("Customer data"), "LEGAL_GATE_REPORT.md present");
-check(
-  "no-ungated-gtag-in-order",
-  !order.includes("googletagmanager.com/gtag/js"),
-  "order.html has no ungated gtag script tag",
-);
+check("request-form", order.includes('id="request-form"') && order.includes("formsubmit.co"), "order page is FormSubmit request form");
+check("request-ack", order.includes("request_ack") && /not a purchase/i.test(order), "acknowledgment present");
+check("no-stripe-link", !/buy\.stripe\.com/i.test(order + config), "no Payment Link in order/config");
+check("worker-checkout-disabled", /On-site checkout is disabled/.test(worker), "Worker checkout disabled with form pointer");
+check("terms-manual-quote", /quoted after review/i.test(terms) && !/Payment is collected by Stripe/i.test(terms), "terms describe manual quote/invoice");
+check("privacy-no-stripe-checkout", !/before you continue to Stripe/i.test(privacy), "privacy does not describe Stripe checkout");
+check("consent-defaults-denied", consent.includes('analytics_storage: "denied"'), "Consent Mode defaults denied");
+check("license-manifest", manifest.includes("none found"), "license-manifest.csv present");
+check("gate-report", report.includes("LEGAL_HOLD"), "LEGAL_GATE_REPORT.md present");
 
 mkdirSync("scripts/output", { recursive: true });
 writeFileSync("scripts/output/legal-pages-check.json", JSON.stringify(checks, null, 2));

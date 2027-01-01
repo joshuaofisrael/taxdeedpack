@@ -4,79 +4,67 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy | Joshua Israel Ventures LLC</title>
-  <meta name="description" content="Privacy policy for taxdeedpack.com and Tax Deed Due Diligence Research Pack orders.">
-  <link rel="canonical" href="https://taxdeedpack.com/privacy.html">
-  <link rel="stylesheet" href="assets/css/site.css?v=legalgate1">
+  <meta name="description" content="Privacy policy for taxdeedpack.com, contact messages, and report requests.">
+  <link rel="canonical" href="https://taxdeedpack.com/privacy">
+  <link rel="stylesheet" href="assets/css/site.css?v=requestform1">
   <script src="assets/js/legal-hold.js"></script>
   <script src="assets/js/consent.js?v=legalgate1"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="index.html">
+      <a class="brand" href="./">
         <div>
           <strong>Tax Deed Pack</strong>
-          <span>Privacy Policy</span>
+          <span>US tax sale reference</span>
         </div>
       </a>
-      <nav class="nav"><a href="about.html">About Us</a>
-        <a href="order.html">Order</a><a href="about.html">About Us</a><br>
-        <a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></nav>
+      <nav class="nav" data-nav>
+        <a href="guides/">Guides</a>
+        <a href="about">About</a>
+        <a href="order">Request a report</a>
+        <a href="terms">Terms</a>
+        <a href="disclaimer">Disclaimer</a>
+      </nav>
     </div>
   </header>
   <main class="legal-page">
     <div class="wrap legal-copy">
       <h1>Privacy Policy</h1>
-      <p>Joshua Israel Ventures LLC is the data controller for taxdeedpack.com, a brand of Joshua Israel Ventures LLC. We collect only what is needed to operate the site, respond to contact messages, and—when paid orders are accepted—take an order, receive payment, generate a research pack, and email the PDF.</p>
-      <div class="hold-banner" role="status">
-        <p>Personalized paid research packs are paused. While paused, the order form does not submit buyer or property details for new paid orders.</p>
-      </div>
+      <p>Joshua Israel Ventures LLC operates taxdeedpack.com. This policy describes information collected when you read the site, send a message, or request a report.</p>
       <h2>Information collected</h2>
       <ul>
-        <li>Buyer name and email (order form, when orders are accepted)</li>
-        <li>Property address and/or APN, county, and state</li>
-        <li>Requested research sections and disclaimer acknowledgment time</li>
-        <li>Optional referral code</li>
-        <li>Stripe payment identifiers and payment status</li>
-        <li>Contact-form name, email, and message</li>
-        <li>Optional analytics events only after you Accept cookies (see below)</li>
+        <li>Contact form: name, email address, and message</li>
+        <li>Report request form: name, email, parcel/APN, county, state, optional auction date, notes, and acknowledgment</li>
+        <li>Analytics: pages viewed, referring site, device and browser type, and approximate location derived from IP address — only after you Accept cookies</li>
+        <li>Browser storage: checklist and calculator notes stay on your device if you use those tools</li>
       </ul>
-      <h2>How it is used</h2>
-      <p>Order data is used to prepare fulfillment, create or match a Stripe payment, email the PDF, track referrals, and operate the authenticated ops view. Stripe processes payment card data. Joshua Israel Ventures LLC does not store full card numbers.</p>
-      <h2>Where order data goes (storage map)</h2>
-      <ul>
-        <li><strong>FormSubmit (formsubmit.co)</strong> — when the live order form was active, it emailed order intake fields to the operator inbox before Stripe Checkout. While paid reports are paused, that submission path is disabled in site code.</li>
-        <li><strong>Stripe</strong> — payment, email prefill, client reference id, and any Stripe Checkout custom fields for property/county.</li>
-        <li><strong>Operator email inbox</strong> — intake and contact messages delivered by FormSubmit; fulfilled PDF delivery uses the configured email provider (Resend) when the Worker/GitHub fulfillment path runs.</li>
-        <li><strong>Cloudflare D1</strong> — used only if the Worker checkout API is deployed; schema can store order and referral rows. The public GitHub Pages form on this branch does not call that API.</li>
-        <li><strong>GitHub Issues / Actions artifacts</strong> — internal ADMINJ free-test path only.</li>
-        <li><strong>Browser sessionStorage</strong> — ops token on the operator browser only (<code>jiv_ops_token</code>).</li>
-      </ul>
-      <h2>Sharing</h2>
-      <p>Data is shared with Stripe for payment, with FormSubmit for form email delivery when those forms run, with the email provider used to deliver the PDF, and with our site host (GitHub Pages / CDN). Preferred partners are linked on the site. We do not sell buyer lists.</p>
-      <h2>Retention</h2>
-      <p>Order, referral, and contact records are kept as long as needed for fulfillment, bookkeeping, and dispute review. There is no automated purge job in the current codebase; retention limits and deletion workflows need operator/counsel review. You may write to joshuaofisrael@gmail.com to request access or correction of your order contact details.</p>
-      <h2 id="cookies">Cookies and consent</h2>
-      <p>Nonessential analytics scripts load only after you choose Accept on the cookie banner, or remain off if you choose Reject, withdraw via Cookie settings, or send Global Privacy Control (GPC). Accept and Reject are equally available. We do not currently run advertising scripts on this branch.</p>
-      <h2>GoatCounter</h2>
-      <p>If you accept, we may use GoatCounter to count anonymous page views. GoatCounter is configured not to use advertising cookies.</p>
-      <h2>Cloudflare Web Analytics</h2>
-      <p>If you accept, we may also use Cloudflare Web Analytics, which is designed to count visits without cookies or cross-site advertising profiles.</p>
-      <h2 id="google-analytics">Google Analytics</h2>
-      <p>If you accept, we may use Google Analytics 4 (measurement ID G-702DE55215). Google Analytics may set cookies such as <code>_ga</code> and <code>_ga_*</code> and collect information such as pages viewed, referring site, device and browser type, and an approximate location derived from IP address. Page location sent to Analytics is configured without query strings. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites that use its services</a>. You can also use the <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt-out browser add-on</a>.</p>
-      <h2>Advertising</h2>
-      <p>This repository branch does not load AdSense or other ad tags. If advertising is added later, a Google-certified CMP may be required for personalized ads in the EEA/UK/Switzerland, and this policy must be updated to match actual behavior before ads are enabled.</p>
-      <h2>Governing law</h2>
-      <p>This page and your use of taxdeedpack.com are governed by the laws of the State of Florida, without regard to conflict of law rules, and any dispute will be brought in the state or federal courts located in Florida.</p>
-      <h2>Order form</h2>
-      <p>When paid orders are accepted and you submit the order form, the details you enter (buyer name, buyer email, property address or APN, county, state, requested sections, and any referral code) are sent to us by email through FormSubmit (formsubmit.co) before you continue to Stripe. While paid reports are paused, the form does not submit those details for new paid checkout.</p>
+      <h2>Report requests</h2>
+      <p>When you submit the request form, the details you enter are emailed to us through FormSubmit (formsubmit.co). No payment card data is collected on this site. If we later invoice you, payment is arranged manually by email outside this website. Request records are kept as needed to reply, quote, fulfill, bookkeep, and review disputes.</p>
       <h2>Contact form</h2>
-      <p>If you use our <a href="/contact/">contact form</a>, the name, email address, and message you enter are sent to us by email through FormSubmit (formsubmit.co), a form delivery service. We use them only to reply to you.</p>
+      <p>If you use our <a href="contact/">contact form</a>, the name, email address, and message you enter are sent by email through FormSubmit. We use them only to reply to you.</p>
+      <h2 id="cookies">Cookies and consent</h2>
+      <p>Nonessential analytics scripts load only after you choose Accept, or remain off if you choose Reject, withdraw via Cookie settings, or send Global Privacy Control (GPC). Accept and Reject are equally available. This branch does not load advertising scripts.</p>
+      <h2>GoatCounter</h2>
+      <p>If you accept, we may use GoatCounter to count anonymous page views.</p>
+      <h2>Cloudflare Web Analytics</h2>
+      <p>If you accept, we may also use Cloudflare Web Analytics.</p>
+      <h2 id="google-analytics">Google Analytics</h2>
+      <p>If you accept, we may use Google Analytics 4 (measurement ID G-702DE55215). Page location is configured without query strings. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites that use its services</a>.</p>
+      <h2>Advertising</h2>
+      <p>This repository branch does not load AdSense. If ads are added later, this policy must be updated before ads are enabled.</p>
+      <h2>Retention</h2>
+      <p>Contact and request messages are kept as long as needed to reply and keep a record. There is no automated purge job in the current codebase.</p>
+      <h2>Governing law</h2>
+      <p>This page is governed by the laws of the State of Florida.</p>
       <h2>Contact</h2>
-      <p><a href="/contact/">Contact form</a> or <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a></p>
+      <p><a href="contact/">Contact form</a> or <a href="mailto:joshuaofisrael@gmail.com">joshuaofisrael@gmail.com</a></p>
     </div>
   </main>
-  <footer class="site-footer"><div class="legal-footer" style="text-align:center;font-size:0.95rem;line-height:1.6;margin:1.25rem auto;max-width:900px;padding:0 16px;"><p style="margin:0 0 6px;">&copy; 2026 Joshua Israel Ventures LLC. All rights reserved. Tax Deed Pack is a trade name of Joshua Israel Ventures LLC, a Florida limited liability company.</p><p style="margin:0;"><a href="terms.html">Terms</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="disclaimer.html">Disclaimer</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="editorial.html">Editorial policy</a> &middot; <a href="image-policy.html">Image policy</a></p></div>
+  <footer class="site-footer">
+    <div class="legal-footer" style="text-align:center;font-size:0.95rem;line-height:1.6;margin:1.25rem auto;max-width:900px;padding:0 16px;">
+      <p style="margin:0;"><a href="terms">Terms</a> &middot; <a href="privacy">Privacy</a> &middot; <a href="disclaimer">Disclaimer</a> &middot; <a href="contact/">Contact</a> &middot; <a href="order">Request a report</a></p>
+    </div>
   </footer>
   <script src="assets/js/site.js"></script>
 </body>

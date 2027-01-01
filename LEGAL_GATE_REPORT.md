@@ -82,3 +82,12 @@ No live customer records, emails, or card data are included in this PR.
 1. **Counsel**: licensing / appraisal / title / broker / legal-advice boundaries; refund and liability cap ($100 vs $149); nonwaivable consumer rights; processor DPAs; when to lift hold.
 2. **Joshua**: deploy approval; live-vs-repo port; image license proofs; AdSense/CMP decision; retention schedule operations.
 3. **Qualified engineer**: single checkout architecture (Payment Link vs Worker+D1); webhook/fulfillment alignment; purge/retention tooling.
+
+
+## 1 Jan 2027 update — no on-site Stripe payment
+
+Owner instruction: TaxDeedPack must not take payment through Stripe. Live evergreen guide hub (`cursor/evergreen-guide-hub-6e1d`) was merged into this branch so deploy does not regress live IA.
+
+| domain | exact URL | observed issue | priority | evidence | fix made | test results | owner |
+|---|---|---|---|---|---|---|---|
+| taxdeedpack.com | /order | On-site Stripe Payment Link / Worker checkout | P0 | prior `buy.stripe.com` Payment Link + `/api/checkout` | Replaced with FormSubmit request form; Worker `/api/checkout` disabled (returns form URL); CTAs → Request a report; terms/privacy manual quote/invoice | grep/site tests; screenshots | Joshua / counsel |

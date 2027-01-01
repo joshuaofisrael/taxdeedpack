@@ -11,11 +11,26 @@ describe("site disclaimer copy", () => {
     expect(source).toContain("not acting as licensed real estate appraisers or real estate brokers");
   });
 
-  it("lists preferred partner URLs on the home page", () => {
+  it("keeps the homepage as a free guide hub", () => {
     const home = readFileSync("site/index.html", "utf8");
-    expect(home).toContain("https://www.titleandabstract.com");
-    expect(home).toContain("https://www.ustaxdeedsolutions.com");
-    expect(home).toContain("Preferred partners");
+    expect(home).toContain("US tax sale reference");
+    expect(home).toContain("tools/due-diligence-checklist");
+    expect(home).toContain("Joshua Israel Ventures LLC");
+    expect(home).not.toContain("Order for $149");
     expect(home.toLowerCase()).not.toContain("london");
+  });
+
+  it("uses a FormSubmit request form instead of Stripe checkout", () => {
+    const order = readFileSync("site/order.html", "utf8");
+    const config = readFileSync("site/assets/js/config.js", "utf8");
+    expect(order).toContain("request-form");
+    expect(order).toContain("Request a report");
+    expect(order).toContain("https://formsubmit.co/4497ee41a1200e746e967998473d21da");
+    expect(order).toContain("TaxDeedPack report request");
+    expect(order).toContain("request_ack");
+    expect(order.toLowerCase()).not.toContain("buy.stripe.com");
+    expect(order.toLowerCase()).not.toContain("pay $149 with stripe");
+    expect(config).not.toContain("buy.stripe.com");
+    expect(config).not.toContain("paymentLink");
   });
 });
