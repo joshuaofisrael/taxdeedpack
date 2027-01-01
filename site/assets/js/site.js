@@ -20,7 +20,7 @@
       text === "order" ||
       text.indexOf("optional custom research") !== -1
     ) {
-      link.textContent = "Request a report";
+      link.textContent = "Request a quote";
       link.classList.remove("btn-gold");
       if (link.classList.contains("btn")) {
         link.classList.add("btn-outline");

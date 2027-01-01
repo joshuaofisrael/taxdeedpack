@@ -30,7 +30,7 @@
     if (!form.request_ack || !form.request_ack.checked) {
       event.preventDefault();
       if (errorEl) {
-        errorEl.textContent = "Please confirm the request acknowledgment before submitting.";
+        errorEl.textContent = "Please confirm the quote-request acknowledgment before submitting.";
       }
       return;
     }

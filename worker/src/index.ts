@@ -94,7 +94,7 @@ app.post("/api/checkout", async (c) => {
   return c.json(
     {
       error:
-        "On-site checkout is disabled. Submit a report request at https://taxdeedpack.com/order — payment is arranged manually by email after review.",
+        "On-site checkout is disabled. Submit a quote request at https://taxdeedpack.com/order — payment is arranged manually by email after review.",
       formUrl: "https://taxdeedpack.com/order",
       legalHoldPaidReports: paidReportsHeld(c.env),
       disabled: true,

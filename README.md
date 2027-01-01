@@ -2,11 +2,11 @@
 
 Independent educational reference on US tax deed auctions, tax lien systems, county due diligence, redemption, and surplus funds, operated by **Joshua Israel Ventures LLC**.
 
-The public site is a free guide library with browser tools. An optional custom research pack remains available on `/order` through the existing Stripe payment link. That offer is secondary and is not part of the main navigation.
+The public site is a free guide library with browser tools. An optional custom research pack can be requested on `/order` as a quote request. That offer is secondary. No payment is taken on the site.
 
-- Price: **$149 USD per property**
-- Delivery: PDF emailed to the buyer
-- Turnaround: within about 4 business hours after payment and the property address or APN are received
+- Price: **priced per parcel, quoted after review**
+- Follow-up: owner replies by email with a price quote
+- Delivery: arranged manually after a quote, not charged on the website
 - Domain: [taxdeedpack.com](https://taxdeedpack.com) (registered at Namecheap; point DNS at GitHub Pages)
 - Operations contact: joshuaofisrael@gmail.com
 
