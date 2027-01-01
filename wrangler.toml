@@ -8,6 +8,8 @@ SITE_URL = "https://taxdeedpack.com"
 EMAIL_FROM = "Tax Deed Pack <orders@taxdeedpack.com>"
 OPS_NOTIFY_EMAIL = "joshuaofisrael@gmail.com"
 ALLOW_DEV_SIMULATE = "0"
+# Reversible hold: refuse new paid checkout/fulfillment until counsel review.
+LEGAL_HOLD_PAID_REPORTS = "1"
 
 [[d1_databases]]
 binding = "DB"

@@ -65,6 +65,10 @@ app.get("/api/health", (c) =>
   }),
 );
 
+function paidReportsHeld(env: Env): boolean {
+  return env.LEGAL_HOLD_PAID_REPORTS === "1" || env.LEGAL_HOLD_PAID_REPORTS === "true";
+}
+
 app.get("/api/config", (c) =>
   c.json({
     company: COMPANY_LEGAL_NAME,
@@ -79,6 +83,7 @@ app.get("/api/config", (c) =>
     partners: PREFERRED_PARTNERS,
     referralSeed: SEEDED_REFERRAL_CODES,
     states: US_STATES,
+    legalHoldPaidReports: paidReportsHeld(c.env),
   }),
 );
 
@@ -89,6 +94,16 @@ app.get("/api/jurisdiction/:state", (c) => {
 });
 
 app.post("/api/checkout", async (c) => {
+  if (paidReportsHeld(c.env)) {
+    return c.json(
+      {
+        error: "Paid reports are paused. New orders are not accepted.",
+        legalHoldPaidReports: true,
+      },
+      503,
+    );
+  }
+
   const parsed = parseCheckoutBody(await c.req.json().catch(() => null));
   if (!parsed.ok) return c.json({ error: parsed.error }, 400);
 
@@ -165,6 +180,13 @@ app.post("/api/stripe/webhook", async (c) => {
   await rememberWebhook(c.env.DB, event.id, event.type);
 
   if (event.type === "checkout.session.completed") {
+    if (paidReportsHeld(c.env)) {
+      return c.json({
+        received: true,
+        legalHoldPaidReports: true,
+        fulfillmentSkipped: true,
+      });
+    }
     const obj = event.data.object;
     const sessionId = String(obj.id || "");
     const paymentIntent =
@@ -192,6 +214,9 @@ app.get("/api/order-status", async (c) => {
 });
 
 app.post("/api/dev/simulate-payment", async (c) => {
+  if (paidReportsHeld(c.env)) {
+    return c.json({ error: "Paid reports are paused.", legalHoldPaidReports: true }, 503);
+  }
   if (c.env.ALLOW_DEV_SIMULATE !== "1") {
     return c.json({ error: "Dev simulate is disabled." }, 403);
   }
@@ -227,6 +252,9 @@ app.get("/api/ops/referrals", async (c) => {
 
 app.post("/api/ops/resend", async (c) => {
   if (!requireOps(c)) return c.json({ error: "Unauthorized." }, 401);
+  if (paidReportsHeld(c.env)) {
+    return c.json({ error: "Paid reports are paused.", legalHoldPaidReports: true }, 503);
+  }
   const body = (await c.req.json().catch(() => ({}))) as { orderId?: string };
   if (!body.orderId) return c.json({ error: "orderId is required." }, 400);
   const result = await fulfillPaidOrder(c.env, body.orderId);

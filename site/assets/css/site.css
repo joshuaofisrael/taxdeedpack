@@ -102,6 +102,13 @@ img { max-width: 100%; }
   font-size: 13px;
   font-weight: 600;
 }
+/* Light surfaces need a darker kicker than gold-soft for WCAG AA contrast. */
+.form-page .kicker,
+.section-head .kicker,
+.about-hero .kicker,
+.legal-page .kicker {
+  color: var(--navy-mid);
+}
 .hero h1, h1, h2, h3 { font-family: var(--serif); line-height: 1.25; }
 .hero h1 { font-size: clamp(36px, 6vw, 58px); max-width: 14ch; margin: 12px 0 18px; }
 .lede { max-width: 62ch; color: #d9d3c7; font-size: 20px; }
@@ -120,6 +127,15 @@ img { max-width: 100%; }
 .price-chip b { font-size: 30px; font-family: var(--serif); display: block; }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .fine { color: #c9c2b4; font-size: 14px; max-width: 70ch; }
+.card .fine,
+section .fine,
+article .fine {
+  color: var(--muted);
+}
+.hero .fine,
+.cta-band .fine {
+  color: #c9c2b4;
+}
 
 section { padding: 72px 0; }
 .section-head { max-width: 68ch; margin-bottom: 32px; }
@@ -303,3 +319,55 @@ th, td { border-bottom: 1px solid var(--rule); text-align: left; padding: 10px 8
 .hero, .about-hero { border-bottom: 4px solid var(--gold); }
 .byline { font-size: 14px; font-style: italic; margin: 4px 0 14px; opacity: 0.9; }
 .fine-dark { font-size: 14px; color: #5a5348; max-width: 70ch; }
+
+.btn-outline {
+  background: transparent;
+  color: var(--navy);
+  border: 1px solid var(--navy-mid);
+}
+.site-header .btn-outline,
+.nav .btn-outline {
+  color: #e8e2d6;
+  border-color: #e8e2d6;
+}
+
+.hold-banner {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--navy-mid);
+  padding: 16px 18px;
+  margin: 0 0 20px;
+}
+.hold-banner p { margin: 0; color: var(--ink); }
+
+.consent-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  background: rgba(255, 253, 248, 0.98);
+  border-top: 1px solid var(--rule);
+  box-shadow: 0 -8px 30px rgba(7, 22, 40, 0.12);
+  padding: 16px 0;
+}
+.consent-banner[hidden] { display: none !important; }
+.consent-banner__inner {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+.consent-banner__copy { max-width: 72ch; }
+.consent-banner__copy p { margin: 0 0 6px; font-size: 15px; }
+.consent-banner__actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.consent-banner__actions .btn { min-width: 7.5rem; }
+@media (max-width: 760px) {
+  .consent-banner__inner { flex-direction: column; align-items: stretch; }
+  .consent-banner__actions { width: 100%; }
+  .consent-banner__actions .btn { flex: 1; }
+}

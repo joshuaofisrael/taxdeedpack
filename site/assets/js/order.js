@@ -2,6 +2,8 @@
   const cfg = window.TAXDEEDPACK || {};
   const paymentLink = cfg.paymentLink || "";
   const intakeEndpoint = cfg.intakeEndpoint || "";
+  const legalHold =
+    window.LEGAL_HOLD_PAID_REPORTS === true || cfg.legalHoldPaidReports === true;
   const INTERNAL_CODE_SHA256 = "d623bcdd29ef476a9bb079f617a4ac1a580e0ace2009e324f982ae9d43969f84";
 
   async function sha256Hex(text) {
@@ -61,8 +63,32 @@
   const disclaimer = document.getElementById("disclaimer-text");
   const errorEl = document.getElementById("form-error");
   const submitBtn = document.getElementById("pay-button");
+  const holdBanner = document.getElementById("paid-reports-hold");
 
-  disclaimer.textContent = window.JIV_DISCLAIMER;
+  function applyHoldUi() {
+    if (!legalHold) return;
+    if (holdBanner) holdBanner.hidden = false;
+    form.setAttribute("aria-disabled", "true");
+    form.querySelectorAll("input, select, button, textarea").forEach(function (el) {
+      el.disabled = true;
+    });
+    if (submitBtn) {
+      submitBtn.textContent = "Paid reports are paused";
+      submitBtn.disabled = true;
+    }
+    const intro = document.getElementById("order-intro");
+    if (intro) {
+      intro.textContent =
+        "Personalized paid research packs are paused while licensing, scope, refunds, liability terms, checkout, and data-processor questions are reviewed. Public-record research pages remain available.";
+    }
+  }
+
+  if (disclaimer) {
+    disclaimer.textContent = window.JIV_DISCLAIMER;
+    disclaimer.setAttribute("tabindex", "0");
+    disclaimer.setAttribute("role", "region");
+    disclaimer.setAttribute("aria-label", "Important Limitations");
+  }
 
   window.JIV_STATES.forEach(function (pair) {
     const opt = document.createElement("option");
@@ -93,7 +119,7 @@
   if (params.get("ref")) {
     form.referralCode.value = params.get("ref").toUpperCase();
   }
-  if (params.get("canceled") === "1") {
+  if (params.get("canceled") === "1" && !legalHold) {
     errorEl.textContent = "Payment was canceled. You can review the form and try again.";
   }
 
@@ -136,10 +162,15 @@
     loadMatrix(stateSelect.value);
   });
   renderFallback(stateSelect.value || "");
+  applyHoldUi();
 
   form.addEventListener("submit", async function (event) {
     event.preventDefault();
     errorEl.textContent = "";
+    if (legalHold) {
+      errorEl.textContent = "Paid reports are paused. New orders are not accepted.";
+      return;
+    }
     if (form.website && form.website.value) return; // honeypot
 
     if (!form.propertyAddress.value.trim() && !form.apn.value.trim()) {
