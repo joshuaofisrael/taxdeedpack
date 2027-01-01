@@ -11,3 +11,4 @@ coverage/
 .vscode/
 tmp/
 /artifacts/
+scripts/output/

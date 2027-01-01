@@ -15,7 +15,10 @@
     "simulate:fulfill": "tsx scripts/simulate-fulfillment.ts",
     "compliance:scan": "tsx scripts/compliance-scan.ts",
     "deploy:worker": "wrangler deploy",
-    "fulfill:github": "tsx scripts/fulfill-github-order.ts"
+    "fulfill:github": "tsx scripts/fulfill-github-order.ts",
+    "check:legal-pages": "node scripts/legal-pages-check.mjs",
+    "check:consent": "node scripts/consent-check.mjs",
+    "check:a11y": "node scripts/a11y-check.mjs"
   },
   "engines": {
     "node": ">=20"
@@ -23,6 +26,8 @@
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250913.0",
     "@types/node": "^24.3.1",
+    "axe-core": "^4.10.3",
+    "playwright": "^1.57.0",
     "tsx": "^4.20.5",
     "typescript": "^5.9.2",
     "vitest": "^3.2.4",

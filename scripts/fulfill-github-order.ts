@@ -68,6 +68,10 @@ async function sendResend(pdfBytes: Uint8Array, filename: string, order: OrderRe
   return { emailed: true, to };
 }
 
+if (process.env.LEGAL_HOLD_PAID_REPORTS === "1" || process.env.LEGAL_HOLD_PAID_REPORTS === "true") {
+  throw new Error("LEGAL_HOLD_PAID_REPORTS is set; personalized pack fulfillment is paused.");
+}
+
 const payload = loadPayload();
 const referral = (payload.referralCode || "").toUpperCase();
 if (!isFreeTestCode(referral)) {

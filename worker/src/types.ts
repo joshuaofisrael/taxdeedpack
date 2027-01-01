@@ -10,6 +10,8 @@ export interface Env {
   SITE_URL: string;
   ALLOW_DEV_SIMULATE: string;
   OPS_NOTIFY_EMAIL: string;
+  /** "1" refuses new paid checkout and fulfillment (legal gate). */
+  LEGAL_HOLD_PAID_REPORTS?: string;
 }
 
 export type OrderStatus =
